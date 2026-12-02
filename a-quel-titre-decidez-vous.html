@@ -11,7 +11,7 @@
 <link rel="icon" href="/favicon.ico">
 <meta name="theme-color" content="#142036">
 <link rel="preload" href="fonts/eb-garamond-revue-roman-2.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" type="image/webp" href="img/salle-de-conseil-1672.webp" imagesrcset="img/salle-de-conseil-960.webp 960w, img/salle-de-conseil-1672.webp 1672w" imagesizes="100vw">
+<link rel="preload" as="image" type="image/webp" href="img/visuel-couverture-1536.webp" imagesrcset="img/visuel-couverture-960.webp 960w, img/visuel-couverture-1536.webp 1536w" imagesizes="(max-width: 1023px) 100vw, 54vw">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Alides Knowledge Center">
@@ -405,12 +405,52 @@ a.ref-liste:hover{text-decoration:underline}
 @keyframes leve{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
 
 /* ---------------------------------------------------------------- impression (A4) */
+/* ---------------------------------------------------------------- visuels de papier découpé (KC_VISUELS=1)
+   Une série de sept images remplace les quatre photographies : la couverture, la planche de la thèse et une ouverture
+   par article. Leur fond clair est accordé à --pierre, leur fond sombre à --nuit. Conclusion et passage vers les
+   instruments restent sans image. Images décoratives : alt vide, masquées à l'impression. */
+.couverture--visuel::before{background:linear-gradient(180deg,rgba(13,22,38,.5) 0,rgba(13,22,38,0) 7rem)}
+/* l'image commence après le titre (10,5 ch du titre = 5,04 fois son corps) et ne dépasse pas 46 rem */
+.couverture--visuel{--titre:clamp(15.1rem,40.3vw,32.8rem);--gauche:calc(max(var(--bord),(100% - var(--page))/2 + var(--bord)) + var(--titre) + 1.25rem)}
+.couverture--visuel .couverture-image{inset:4.6rem auto 5.6rem var(--gauche);width:min(calc(100% - var(--gauche) - 1.5%),46rem)}
+.couverture--visuel .couverture-image img{object-fit:contain;object-position:50% 50%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 4%,#000 96%,transparent 100%),linear-gradient(180deg,transparent 0,#000 4%,#000 96%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 4%,#000 96%,transparent 100%),linear-gradient(180deg,transparent 0,#000 4%,#000 96%,transparent 100%);mask-composite:intersect}
+.planche--claire{background:var(--pierre);color:var(--nuit)}
+.planche--claire::before{display:none}
+.planche--claire .planche-image{inset:0 0 0 auto;aspect-ratio:1672/941;max-width:100%}
+.planche--claire .planche-image img{object-fit:cover;object-position:100% 50%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 11%);mask-image:linear-gradient(90deg,transparent 0,#000 11%)}
+.planche--claire .these{color:var(--nuit);max-width:14.5em}
+.planche--unie::before{display:none}
+.planche--unie .planche-texte{min-height:clamp(15rem,27vw,21rem)}
+.tete .tete-visuel{display:block;grid-column:3;margin:clamp(2rem,4vw,2.9rem) 0 0}
+.tete .tete-visuel img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.instruments-tete--seul{display:block;padding-left:calc(var(--bord) + var(--marge))}
+.instruments-tete--seul>div{max-width:var(--mesure)}
+@media (max-width:1023px){
+  /* couverture empilée : le menu du site reste sur le bleu, la sculpture vient dessous, entière */
+  .couverture-zone--visuel .site-bar{position:static;background:var(--nuit)}
+  .couverture--visuel .couverture-image{position:relative;inset:auto;z-index:0;aspect-ratio:3/2;width:min(100%,36rem);margin:.4rem auto 0}
+  .couverture--visuel .couverture-image img{-webkit-mask-image:none;mask-image:none}
+  .couverture--visuel .couverture-image::after{display:none}
+  .couverture--visuel::before{display:none}
+  .couverture--visuel .couverture-texte{min-height:0;padding-top:1.6rem;gap:2rem}
+}
+@media (min-width:768px) and (max-width:1023px){.planche--claire .these{max-width:12.2em}}
+@media (max-width:767px){
+  .couverture--visuel .couverture-image{margin-top:0;aspect-ratio:16/10}
+  .couverture--visuel .couverture-image img{object-fit:cover}
+  .couverture--visuel .couverture-texte{padding-top:.4rem;gap:1.3rem}
+  .planche--claire .planche-image{position:relative;inset:auto;aspect-ratio:16/10;max-width:none}
+  .planche--claire .planche-image img{object-position:90% 50%;-webkit-mask-image:none;mask-image:none}
+  .planche--claire .planche-image::after{background:linear-gradient(180deg,rgba(239,235,228,0) 74%,var(--pierre) 100%)}
+  .planche--claire .these{max-width:none}
+}
+
 @media print{
   @page{size:A4;margin:18mm 17mm 20mm}
   :root{--corps:11pt;--interligne:1.46;--mesure:150mm;--marge:0rem;--bord:0rem}
   html{scroll-behavior:auto}
   body{background:#fff;color:#000}
-  .site-bar,.skip,.fil,.a-lire,.entrer,.couverture-image,.planche-image,.instruments-visuel,.source-fiche,.reprise,.auteur-lien{display:none!important}
+  .site-bar,.skip,.fil,.a-lire,.entrer,.couverture-image,.planche-image,.instruments-visuel,.tete-visuel,.source-fiche,.reprise,.auteur-lien{display:none!important}
   a.ref{font-size:.84em;line-height:inherit;vertical-align:baseline;font-weight:400;margin-left:.25em}
   a.ref::before{content:"["}
   a.ref::after{content:"]";position:static;inset:auto}
@@ -763,7 +803,7 @@ a.ref-liste:hover{text-decoration:underline}
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<div class="couverture-zone">
+<div class="couverture-zone couverture-zone--visuel">
 <header class="site-bar"><div class="inner">
 <a class="brand" href="https://www.alides.org">Alides <small>Knowledge Center</small></a>
 <nav class="site-nav" aria-label="Navigation Alides">
@@ -771,8 +811,8 @@ a.ref-liste:hover{text-decoration:underline}
 <a href="https://www.alides.org/board-services/board-advisory-questions">Gouvernance</a>
 <a href="https://revue.alides.org/" aria-current="page">Knowledge Center</a>
 </nav></div></header>
-<section class="couverture" aria-labelledby="titre">
-<figure class="couverture-image"><picture><source type="image/webp" srcset="img/salle-de-conseil-960.webp 960w, img/salle-de-conseil-1672.webp 1672w" sizes="100vw"><img src="img/salle-de-conseil-1672.jpg" srcset="img/salle-de-conseil-960.jpg 960w, img/salle-de-conseil-1672.jpg 1672w" sizes="100vw" width="1672" height="941" alt="" decoding="async" fetchpriority="high"></picture></figure>
+<section class="couverture couverture--visuel" aria-labelledby="titre">
+<figure class="couverture-image"><picture><source type="image/webp" srcset="img/visuel-couverture-960.webp 960w, img/visuel-couverture-1536.webp 1536w" sizes="(max-width: 1023px) 100vw, 54vw"><img src="img/visuel-couverture-1536.jpg" srcset="img/visuel-couverture-960.jpg 960w, img/visuel-couverture-1536.jpg 1536w" sizes="(max-width: 1023px) 100vw, 54vw" width="1536" height="1024" alt="" decoding="async" fetchpriority="high"></picture></figure>
 <div class="couverture-texte">
 <p class="edition"><span class="pc">Dossier stratégique</span><span class="edition-date"><time datetime="2026-12-02">Décembre 2026</time></span></p>
 <div class="couverture-titre">
@@ -844,7 +884,7 @@ a.ref-liste:hover{text-decoration:underline}
 <p class="tc lettrine">Un ven­dredi soir, le fon­da­teur d’un groupe fami­lial reçoit l’appel qu’il atten­dait depuis dix ans. Son prin­ci­pal concur­rent est à vendre. Le ven­deur veut une réponse sous six semaines. Le fon­da­teur connaît la cible, ses clients et son poten­tiel. Il dirige le groupe, en détient la majo­rité et en pré­side le conseil. Avant la fin du dîner, il donne son accord de prin­cipe à l’acqui­si­tion. Les équipes devront en confir­mer les conditions.</p>
 <p class="tc">Cette situa­tion fic­tive ser­vira de fil conduc­teur au dossier.</p>
 <p class="tc">La connais­sance que le fon­da­teur a du ter­rain éclaire l’inté­rêt indus­triel de l’opé­ra­tion. Or celle-ci accroît aussi la concen­tra­tion du patri­moine fami­lial ; elle engage les res­sources dis­po­nibles pour les action­naires et la capa­cité des équipes à inté­grer une nou­velle entre­prise. Le fon­da­teur peut avoir plei­ne­ment conscience de ces enjeux, mais encore faut-il qu’ils aient été exa­mi­nés sépa­ré­ment, par des inter­lo­cu­teurs capables de deman­der une autre conclusion.</p>
-<div class="planche plein"><figure class="planche-image"><picture><source type="image/webp" srcset="img/escalier-960.webp 960w, img/escalier-1672.webp 1672w" sizes="100vw"><img src="img/escalier-1672.jpg" srcset="img/escalier-960.jpg 960w, img/escalier-1672.jpg 1672w" sizes="100vw" width="1672" height="941" alt="" decoding="async" loading="lazy"></picture></figure><div class="planche-texte"><p class="these">Alides soutient que le cumul des fonctions ne réduit aucune exigence de gouvernance. Il oblige à organiser la confrontation entre les responsabilités qu’une même personne exerce.</p></div></div>
+<div class="planche plein planche--claire"><figure class="planche-image"><picture><source type="image/webp" srcset="img/visuel-these-960.webp 960w, img/visuel-these-1672.webp 1672w" sizes="(max-width: 767px) 100vw, 66rem"><img src="img/visuel-these-1672.jpg" srcset="img/visuel-these-960.jpg 960w, img/visuel-these-1672.jpg 1672w" sizes="(max-width: 767px) 100vw, 66rem" width="1672" height="941" alt="" decoding="async" loading="lazy"></picture></figure><div class="planche-texte"><p class="these">Alides soutient que le cumul des fonctions ne réduit aucune exigence de gouvernance. Il oblige à organiser la confrontation entre les responsabilités qu’une même personne exerce.</p></div></div>
 <p class="tc">Une même acqui­si­tion peut ren­for­cer l’entre­prise tout en expo­sant davan­tage ses action­naires qu’ils ne sou­haitent l’être. À l’inverse, elle peut être voulue par l’action­naire alors que les condi­tions de sa réus­site restent insuf­fi­sam­ment éta­blies. Ces ten­sions expriment trois res­pon­sa­bi­li­tés dif­fé­rentes : celle du diri­geant envers l’entre­prise, celle de l’action­naire envers le patri­moine, celle du conseil envers la qua­lité de la déci­sion. Leur examen doit pou­voir modi­fier le projet, en chan­ger les condi­tions ou conduire à y renon­cer, faute de quoi la dis­cus­sion devient un exer­cice de vali­da­tion. La déci­sion n’en reste pas moins à celui qui arbitre ; il doit seule­ment avoir eu à répondre.</p>
 <p class="tc">Des fonc­tions dis­tinctes donnent à ces ques­tions des inter­lo­cu­teurs iden­ti­fiés. Le code maro­cain de bonne gou­ver­nance de 2025 demande d’ailleurs au conseil, pour conser­ver son indé­pen­dance de juge­ment, d’éviter de nommer la même per­sonne à sa pré­si­dence et à la direc­tion générale<a class="ref" href="#source-24" data-loc="2.C"><span class="sr-only">Source </span>24<span class="ref-loc">, 2.C</span></a>. Lorsque la même per­sonne les exerce, il lui revient en revanche de faire entendre d’autres voix, de leur donner accès à l’infor­ma­tion et de pré­ser­ver leur capa­cité à contes­ter son appré­cia­tion. La pré­sence d’un conseil ou d’un comité prend tout son sens lorsque cette pos­si­bi­lité est réelle.</p>
 <p class="tc">C’est le sens que nous don­nons à la prise de hau­teur. On l’entend d’ordi­naire comme un éloi­gne­ment du ter­rain, alors qu’elle consiste à mettre son juge­ment à l’épreuve des res­pon­sa­bi­li­tés que l’on porte. La proxi­mité du fon­da­teur avec ses clients, ses équipes et ses opé­ra­tions nour­rit ce juge­ment ; un examen contra­dic­toire en éprouve les conclu­sions. La pré­sence sur le ter­rain et la qua­lité de la gou­ver­nance se ren­forcent ainsi.</p>
@@ -855,7 +895,7 @@ a.ref-liste:hover{text-decoration:underline}
 </div>
 </article>
 <article class="chapitre chapitre--question" id="article-1" aria-labelledby="article-1-h">
-<header class="tete"><p class="repere numero"><span class="sr-only">Article </span>1</p><h2 id="article-1-h">Une décision, trois lectures</h2><p class="chapeau">Une décision peut être pertinente pour l’entreprise, lourde à porter pour ses actionnaires et insuffisamment éprouvée par son conseil. La qualité de l’arbitrage dépend de la capacité de ces trois lectures à se rencontrer avant l’engagement, puis à éclairer son suivi.</p></header>
+<header class="tete"><p class="repere numero"><span class="sr-only">Article </span>1</p><h2 id="article-1-h">Une décision, trois lectures</h2><p class="chapeau">Une décision peut être pertinente pour l’entreprise, lourde à porter pour ses actionnaires et insuffisamment éprouvée par son conseil. La qualité de l’arbitrage dépend de la capacité de ces trois lectures à se rencontrer avant l’engagement, puis à éclairer son suivi.</p><figure class="tete-visuel"><picture><source type="image/webp" srcset="img/visuel-article-1-960.webp 960w, img/visuel-article-1-1774.webp 1774w" sizes="(max-width: 700px) 100vw, 39rem"><img src="img/visuel-article-1-1774.jpg" srcset="img/visuel-article-1-960.jpg 960w, img/visuel-article-1-1774.jpg 1774w" sizes="(max-width: 700px) 100vw, 39rem" width="1774" height="1183" alt="" decoding="async" loading="lazy"></picture></figure></header>
 <div class="corps">
 <h3 id="article-1-une-meme-decision-repond-a-trois-questions">Une même décision répond à trois questions</h3>
 <p class="tc lettrine">Un fon­da­teur peut connaître par­fai­te­ment son marché, mesu­rer ce qu’il engage et avoir lon­gue­ment réflé­chi avant de déci­der. Le pro­blème com­mence lorsque cette réflexion per­son­nelle tient lieu de confron­ta­tion entre les res­pon­sa­bi­li­tés qu’il exerce.</p>
@@ -912,7 +952,7 @@ a.ref-liste:hover{text-decoration:underline}
 </div>
 </article>
 <article class="chapitre chapitre--question" id="article-2" aria-labelledby="article-2-h">
-<header class="tete"><p class="repere numero"><span class="sr-only">Article </span>2</p><h2 id="article-2-h">Piloter : ce qui remonte, et à quel titre</h2><p class="chapeau">Décider de ce qui remonte au dirigeant propriétaire façonne ce que son équipe saura trancher sans lui. La délégation se mesure à la solidité du mandat lorsque son titulaire fait un choix différent de celui du fondateur.</p></header>
+<header class="tete"><p class="repere numero"><span class="sr-only">Article </span>2</p><h2 id="article-2-h">Piloter : ce qui remonte, et à quel titre</h2><p class="chapeau">Décider de ce qui remonte au dirigeant propriétaire façonne ce que son équipe saura trancher sans lui. La délégation se mesure à la solidité du mandat lorsque son titulaire fait un choix différent de celui du fondateur.</p><figure class="tete-visuel"><picture><source type="image/webp" srcset="img/visuel-article-2-960.webp 960w, img/visuel-article-2-1536.webp 1536w" sizes="(max-width: 700px) 100vw, 39rem"><img src="img/visuel-article-2-1536.jpg" srcset="img/visuel-article-2-960.jpg 960w, img/visuel-article-2-1536.jpg 1536w" sizes="(max-width: 700px) 100vw, 39rem" width="1536" height="1024" alt="" decoding="async" loading="lazy"></picture></figure></header>
 <div class="corps">
 <h3 id="article-2-une-decision-qui-remonte-dit-ce-qui-manque-a-l-equipe">Une décision qui remonte dit ce qui manque à l’équipe</h3>
 <p class="tc lettrine">Les déci­sions n’attendent pas un comité ; elles attendent quelqu’un. Dans un groupe conduit par son fon­da­teur, une offre com­mer­ciale, un recru­te­ment et une acqui­si­tion peuvent ainsi se retrou­ver devant le même bureau.</p>
@@ -973,7 +1013,7 @@ a.ref-liste:hover{text-decoration:underline}
 </div>
 </article>
 <article class="chapitre chapitre--question" id="article-3" aria-labelledby="article-3-h">
-<header class="tete"><p class="repere numero"><span class="sr-only">Article </span>3</p><h2 id="article-3-h">Saisir : dire oui, ou non, à temps</h2><p class="chapeau">Les six semaines laissées par un vendeur éprouvent des choix arrêtés bien avant son appel. Saisir l’occasion suppose aussi de savoir ce que le groupe accepte de lui consacrer et ce qu’il renonce, pour cela, à faire.</p></header>
+<header class="tete"><p class="repere numero"><span class="sr-only">Article </span>3</p><h2 id="article-3-h">Saisir : dire oui, ou non, à temps</h2><p class="chapeau">Les six semaines laissées par un vendeur éprouvent des choix arrêtés bien avant son appel. Saisir l’occasion suppose aussi de savoir ce que le groupe accepte de lui consacrer et ce qu’il renonce, pour cela, à faire.</p><figure class="tete-visuel"><picture><source type="image/webp" srcset="img/visuel-article-3-960.webp 960w, img/visuel-article-3-1536.webp 1536w" sizes="(max-width: 700px) 100vw, 39rem"><img src="img/visuel-article-3-1536.jpg" srcset="img/visuel-article-3-960.jpg 960w, img/visuel-article-3-1536.jpg 1536w" sizes="(max-width: 700px) 100vw, 39rem" width="1536" height="1024" alt="" decoding="async" loading="lazy"></picture></figure></header>
 <div class="corps">
 <h3 id="article-3-la-vitesse-se-prepare">La vitesse se prépare</h3>
 <p class="tc lettrine">La rapi­dité du pro­prié­taire diri­geant peut faire la dif­fé­rence. Il connaît son marché, mesure per­son­nel­le­ment ce qu’il engage et peut rap­pro­cher des arbi­trages qui pren­draient ailleurs plu­sieurs cir­cuits. Sa pré­sence dans une négo­cia­tion peut aussi donner au ven­deur une confiance qu’aucun autre inter­lo­cu­teur n’apporte. McKinsey a observé des situa­tions où l’enga­ge­ment per­son­nel du pro­prié­taire valait un contrat signé<a class="ref" href="#source-4" data-loc="p. 2"><span class="sr-only">Source </span>4<span class="ref-loc">, p. 2</span></a> ; Zook et Allen comptent le biais pour l’action parmi les avan­tages de l’esprit de propriétaire<a class="ref" href="#source-13" data-loc="p. 27"><span class="sr-only">Source </span>13<span class="ref-loc">, p. 27</span></a>.</p>
@@ -1040,7 +1080,7 @@ a.ref-liste:hover{text-decoration:underline}
 </div>
 </article>
 <article class="chapitre chapitre--question" id="article-4" aria-labelledby="article-4-h">
-<header class="tete"><p class="repere numero"><span class="sr-only">Article </span>4</p><h2 id="article-4-h">Nommer ses vulnérabilités</h2><p class="chapeau">Un groupe peut maîtriser ses risques d’activité et rester vulnérable à la manière dont son capital, ses pouvoirs et ses savoirs sont détenus. Les nommer engage les actionnaires, le conseil et la direction, chacun dans ses responsabilités.</p></header>
+<header class="tete"><p class="repere numero"><span class="sr-only">Article </span>4</p><h2 id="article-4-h">Nommer ses vulnérabilités</h2><p class="chapeau">Un groupe peut maîtriser ses risques d’activité et rester vulnérable à la manière dont son capital, ses pouvoirs et ses savoirs sont détenus. Les nommer engage les actionnaires, le conseil et la direction, chacun dans ses responsabilités.</p><figure class="tete-visuel"><picture><source type="image/webp" srcset="img/visuel-article-4-960.webp 960w, img/visuel-article-4-1536.webp 1536w" sizes="(max-width: 700px) 100vw, 39rem"><img src="img/visuel-article-4-1536.jpg" srcset="img/visuel-article-4-960.jpg 960w, img/visuel-article-4-1536.jpg 1536w" sizes="(max-width: 700px) 100vw, 39rem" width="1536" height="1024" alt="" decoding="async" loading="lazy"></picture></figure></header>
 <div class="corps">
 <h3 id="article-4-certaines-vulnerabilites-echappent-a-la-cartographie-des-risques">Certaines vulnérabilités échappent à la cartographie des risques</h3>
 <p class="tc lettrine">Une acqui­si­tion est exa­mi­née sous l’angle de son prix, de son finan­ce­ment, de ses mar­chés et de son inté­gra­tion. Or elle peut aussi accroître la concen­tra­tion du patri­moine fami­lial, enga­ger des garan­ties per­son­nelles et rendre plus dif­fi­cile la réponse à un besoin de liqui­dité d’un asso­cié. Ces effets demandent leur propre examen.</p>
@@ -1117,7 +1157,7 @@ a.ref-liste:hover{text-decoration:underline}
 </div>
 </article>
 <article class="chapitre chapitre--question" id="article-5" aria-labelledby="article-5-h">
-<header class="tete"><p class="repere numero"><span class="sr-only">Article </span>5</p><h2 id="article-5-h">Transmettre : on hérite d’une manière de décider</h2><p class="chapeau">La succession ouvre un chapitre nouveau dans des conditions de pouvoir héritées. Elle doit donner au nouveau dirigeant les moyens de comprendre les choix qui le précèdent et la capacité de les faire évoluer.</p></header>
+<header class="tete"><p class="repere numero"><span class="sr-only">Article </span>5</p><h2 id="article-5-h">Transmettre : on hérite d’une manière de décider</h2><p class="chapeau">La succession ouvre un chapitre nouveau dans des conditions de pouvoir héritées. Elle doit donner au nouveau dirigeant les moyens de comprendre les choix qui le précèdent et la capacité de les faire évoluer.</p><figure class="tete-visuel"><picture><source type="image/webp" srcset="img/visuel-article-5-960.webp 960w, img/visuel-article-5-1536.webp 1536w" sizes="(max-width: 700px) 100vw, 39rem"><img src="img/visuel-article-5-1536.jpg" srcset="img/visuel-article-5-960.jpg 960w, img/visuel-article-5-1536.jpg 1536w" sizes="(max-width: 700px) 100vw, 39rem" width="1536" height="1024" alt="" decoding="async" loading="lazy"></picture></figure></header>
 <div class="corps">
 <h3 id="article-5-les-etudes-mesurent-un-recul-moyen-non-une-regle">Les études mesurent un recul moyen, non une règle</h3>
 <p class="tc lettrine">L’étude de McKinsey, publiée en février 2026, com­prend une ana­lyse rétros­pec­tive de 200 entre­prises fami­liales cotées dans 40 pays, ayant changé de diri­geant entre 2000 et 2020. Le ren­de­ment total pour l’action­naire recule en moyenne de 5,7 points dans les cinq années sui­vant la tran­si­tion, par rap­port aux cinq précédentes<a class="ref" href="#source-3" data-loc="p. 4"><span class="sr-only">Source </span>3<span class="ref-loc">, p. 4</span></a>. Un peu plus d’un tiers de ces entre­prises font mieux après la tran­si­tion qu’avant<a class="ref" href="#source-3" data-loc="p. 5"><span class="sr-only">Source </span>3<span class="ref-loc">, p. 5</span></a>. Le recul moyen n’est donc pas une règle.</p>
@@ -1186,13 +1226,13 @@ a.ref-liste:hover{text-decoration:underline}
 </div>
 </article>
 <article class="chapitre chapitre--instruments chapitre--passerelle" id="instruments" aria-labelledby="instruments-h">
-<header class="instruments-tete"><div><p class="repere">Instruments</p><h2 id="instruments-h">Pour décider et suivre</h2>
+<header class="instruments-tete instruments-tete--seul"><div><p class="repere">Instruments</p><h2 id="instruments-h">Pour décider et suivre</h2>
 <p class="tc">Ces cinq ins­tru­ments tra­duisent la thèse du dos­sier dans la pré­pa­ra­tion, l’arbi­trage et le suivi des déci­sions majeures. Ils pré­cisent les res­pon­sa­bi­li­tés, rendent visibles les hypo­thèses et per­mettent d’exa­mi­ner com­ment les déci­sions sont effec­ti­ve­ment prises.</p>
 <ol class="passerelle-liste"><li><a href="a-quel-titre-decidez-vous-instruments.html#instrument-1"><span class="n">1</span> <span class="t">La fiche d’arbitrage</span></a></li><li><a href="a-quel-titre-decidez-vous-instruments.html#instrument-2"><span class="n">2</span> <span class="t">Les rôles et les décisions réellement remontées</span></a></li><li><a href="a-quel-titre-decidez-vous-instruments.html#instrument-3"><span class="n">3</span> <span class="t">Choisir le traitement d’un risque</span></a></li><li><a href="a-quel-titre-decidez-vous-instruments.html#instrument-4"><span class="n">4</span> <span class="t">Les vulnérabilités d’actionnariat et de continuité</span></a></li><li><a href="a-quel-titre-decidez-vous-instruments.html#instrument-5"><span class="n">5</span> <span class="t">Cinq questions pour examiner les pratiques</span></a></li></ol>
-<p class="passerelle-lien"><a href="a-quel-titre-decidez-vous-instruments.html">Ouvrir les cinq instruments</a></p></div><figure class="instruments-visuel"><picture><source type="image/webp" srcset="img/dossier-bleu-560.webp 560w, img/dossier-bleu-900.webp 900w" sizes="(max-width: 899px) 24rem, 30vw"><img src="img/dossier-bleu-900.jpg" srcset="img/dossier-bleu-560.jpg 560w, img/dossier-bleu-900.jpg 900w" sizes="(max-width: 899px) 24rem, 30vw" width="900" height="1125" alt="" decoding="async" loading="lazy"></picture></figure></header>
+<p class="passerelle-lien"><a href="a-quel-titre-decidez-vous-instruments.html">Ouvrir les cinq instruments</a></p></div></header>
 </article>
 <article class="chapitre chapitre--planche" id="conclusion" aria-labelledby="conclusion-h">
-<div class="planche"><figure class="planche-image"><picture><source type="image/webp" srcset="img/galerie-960.webp 960w, img/galerie-1672.webp 1672w" sizes="100vw"><img src="img/galerie-1672.jpg" srcset="img/galerie-960.jpg 960w, img/galerie-1672.jpg 1672w" sizes="100vw" width="1672" height="941" alt="" decoding="async" loading="lazy"></picture></figure><div class="planche-texte"><p class="repere-clair">Conclusion</p><h2 id="conclusion-h">Ce qu’une décision a dû surmonter</h2></div></div>
+<div class="planche planche--unie"><div class="planche-texte"><p class="repere-clair">Conclusion</p><h2 id="conclusion-h">Ce qu’une décision a dû surmonter</h2></div></div>
 <div class="corps">
 <p class="tc lettrine">Une déci­sion impor­tante se suit d’ordi­naire par rap­port à son plan : le calen­drier, le budget, les syner­gies atten­dues. Ce dos­sier défend une exi­gence sup­plé­men­taire : suivre les hypo­thèses qui jus­ti­fiaient le choix et les objec­tions que l’arbi­trage n’a pas rete­nues. Car un plan peut être res­pecté alors qu’une raison déci­sive d’enga­ger l’opé­ra­tion a dis­paru. Et ce qu’une déci­sion a dû sur­mon­ter ne dis­pa­raît pas avec l’arbitrage.</p>
 <div class="cas" role="note" aria-label="Le cas fictif"><p class="cas-label"><span class="cas-nom">Le cas</span> <span class="cas-moment">un an plus tard</span></p>
