@@ -29,7 +29,7 @@
 <meta name="twitter:title" content="À quel titre décidez-vous ? — Dossier stratégique | Alides Knowledge Center">
 <meta name="twitter:description" content="Lorsqu’un fondateur dirige son groupe, en détient la majorité et en préside le conseil, il exerce trois responsabilités. Le dossier soutient que ce cumul ne réduit aucune exigence de gouvernance : il oblige à organiser leur confrontation. Éditorial, cinq articles et cinq instruments pour les dirigeants et les actionnaires de groupes familiaux.">
 <meta name="twitter:image" content="https://revue.alides.org/og-a-quel-titre-decidez-vous.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "À quel titre décidez-vous ?", "alternativeHeadline": "Prendre de la hauteur, à la tête d’un groupe familial, c’est organiser la confrontation de ses propres responsabilités.", "description": "Lorsqu’un fondateur dirige son groupe, en détient la majorité et en préside le conseil, il exerce trois responsabilités. Le dossier soutient que ce cumul ne réduit aucune exigence de gouvernance : il oblige à organiser leur confrontation. Éditorial, cinq articles et cinq instruments pour les dirigeants et les actionnaires de groupes familiaux.", "inLanguage": "fr", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "Mehdi El Idrissi", "jobTitle": "Managing Partner, Alides"}, "publisher": {"@type": "Organization", "name": "Alides", "url": "https://www.alides.org"}, "mainEntityOfPage": "https://revue.alides.org/a-quel-titre-decidez-vous.html", "image": "https://revue.alides.org/og-a-quel-titre-decidez-vous.jpg", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Dossiers Stratégiques — Alides Knowledge Center"}, "wordCount": 12728, "timeRequired": "PT65M", "articleSection": "Knowledge Center"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "À quel titre décidez-vous ?", "alternativeHeadline": "Prendre de la hauteur, à la tête d’un groupe familial, c’est organiser la confrontation de ses propres responsabilités.", "description": "Lorsqu’un fondateur dirige son groupe, en détient la majorité et en préside le conseil, il exerce trois responsabilités. Le dossier soutient que ce cumul ne réduit aucune exigence de gouvernance : il oblige à organiser leur confrontation. Éditorial, cinq articles et cinq instruments pour les dirigeants et les actionnaires de groupes familiaux.", "inLanguage": "fr", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "Mehdi El Idrissi", "jobTitle": "Managing Partner, Alides"}, "publisher": {"@type": "Organization", "name": "Alides", "url": "https://www.alides.org"}, "mainEntityOfPage": "https://revue.alides.org/a-quel-titre-decidez-vous.html", "image": "https://revue.alides.org/og-a-quel-titre-decidez-vous.jpg", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Dossiers Stratégiques — Alides Knowledge Center"}, "wordCount": 14408, "timeRequired": "PT70M", "articleSection": "Knowledge Center"}</script>
 <style>
 @font-face{font-family:"EB Garamond";font-style:normal;font-weight:400 800;font-display:swap;src:url("fonts/eb-garamond-revue-roman-2.woff2") format("woff2")}
 @font-face{font-family:"EB Garamond";font-style:italic;font-weight:400 800;font-display:swap;src:url("fonts/eb-garamond-revue-italic-2.woff2") format("woff2")}
@@ -475,6 +475,206 @@ a.ref-liste:hover{text-decoration:underline}
   .pratique .tableau td.lire::before{content:attr(data-label);display:inline;margin:0;font-family:var(--serif);font-variant-caps:all-small-caps;letter-spacing:.07em;font-size:1.02rem;line-height:1.3;color:var(--ardoise)}
 }
 @media print{.pratique{border-top:0;padding-top:0;margin-top:6mm}.pratique .tableau td.lire{width:34mm}.sommaire{break-inside:avoid}}
+
+/* ---------------------------------------------------------------- figures (lot 3)
+   Anatomie commune : filet bleu nuit, « Figure n », titre en phrase, corps, pied (source ou note).
+   Deux tons d'une même couleur (#142036 et #7F8CA6, contrôlés sur le fond #F7F5F2) ; caractère droit.
+   Le corps reste un tableau pour les lecteurs d'écran ; la mise en forme est faite en grille.
+   .barres : un panneau par mesure, une barre par série ; .liste : une série, une ligne par modalité ;
+   .idee : schémas (lectures, causes, paliers, traverse, trans). */
+.figure{--ton2:#7F8CA6;--piste:#E2E5EB;--bande:rgba(127,140,166,.13);--g:clamp(1.3rem,3vw,2.3rem);margin:2.3rem 0 2.6rem;padding:1.15rem 0 .95rem;border-top:2px solid var(--nuit);border-bottom:1px solid var(--filet-fort)}
+.figure figcaption,.exemple figcaption{margin:0 0 1.35rem}
+.figure-n{margin:0 0 .3rem;font-weight:500;font-size:1.08rem;line-height:1.2;color:var(--ardoise);font-variant-numeric:lining-nums}
+.figure-n .pc{letter-spacing:.09em;margin-right:.12em}
+.figure-t{margin:0;max-width:44rem;font-size:1.36rem;line-height:1.3;font-weight:500;color:var(--nuit);text-wrap:balance}
+.figure table{display:block;width:100%;font-variant-numeric:lining-nums}
+.figure thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+.figure tr{display:block;min-width:0}
+.figure .barre{display:block;height:12px;border-radius:0 4px 4px 0;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.figure .barre.piste{background:var(--piste)}
+.figure .barre>span{display:block;height:100%;border-radius:0 4px 4px 0;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.figure .val{font-size:1.24rem;line-height:1;font-weight:500;color:var(--nuit);white-space:nowrap}
+.figure-source{margin:1.25rem 0 0;font-size:.98rem;line-height:1.4;color:var(--ardoise)}
+
+/* barres */
+.barres tbody{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(1.6rem,4vw,2.8rem);row-gap:1.5rem}
+.barres tbody th{display:block;text-align:left;font-variant-caps:all-small-caps;letter-spacing:.07em;font-weight:500;font-size:1.08rem;line-height:1.22;color:var(--ardoise);padding:0 0 .15rem;min-height:2.64rem}
+.barres td{display:grid;grid-template-columns:minmax(0,1fr) var(--val,5.3rem);column-gap:.85rem;align-items:center;padding:.6rem 0 0}
+.barres td::before{content:attr(data-label);grid-column:1/-1;font-size:1.04rem;line-height:1.3;color:var(--encre);padding-bottom:.28rem}
+.barres .s1 .barre>span{background:var(--nuit)}
+.barres .s2 .barre>span{background:var(--ton2)}
+
+/* liste */
+.liste thead{position:static;width:auto;height:auto;overflow:visible;clip:auto;display:block}
+.liste thead tr,.liste tbody tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,44%);column-gap:1.3rem}
+.liste thead th{font-variant-caps:all-small-caps;letter-spacing:.07em;font-weight:500;font-size:1.04rem;line-height:1.22;color:var(--ardoise);text-align:left;padding:0 0 .55rem;align-self:end}
+.liste tbody{display:block;border-top:1px solid var(--filet-fort)}
+.liste tbody tr{align-items:center;padding:.6rem 0;border-bottom:1px solid var(--filet)}
+.liste tbody tr:last-child{border-bottom:0;padding-bottom:.1rem}
+.liste tbody th{font-weight:400;font-size:1.07rem;line-height:1.32;color:var(--encre);text-align:left}
+.liste tr.fort th{font-weight:600;color:var(--nuit)}
+.liste td{display:grid;grid-template-columns:minmax(0,1fr) 3.6rem;column-gap:.8rem;align-items:center}
+.liste .barre>span{background:var(--ton2)}
+.liste tr.fort .barre>span{background:var(--nuit)}
+.liste .val{text-align:right;font-size:1.16rem}
+.liste tr:not(.fort) .val{font-weight:400;color:var(--encre)}
+
+/* figures d'idée : base */
+.idee tbody{display:grid;min-width:0}
+.idee th,.idee td{display:block;padding:0;text-align:left;font-weight:400;min-width:0}
+.idee tbody th{font-variant-caps:all-small-caps;letter-spacing:.07em;font-weight:500;font-size:1.12rem;line-height:1.22;color:var(--nuit)}
+.idee td{font-size:1.05rem;line-height:1.4;color:var(--encre)}
+.idee td[data-label]::before{content:attr(data-label);display:block;font-variant-caps:all-small-caps;letter-spacing:.07em;font-size:1.04rem;line-height:1.25;color:var(--ardoise);margin:0 0 .2rem}
+.idee .issue,.idee .issue::before,.idee li::before,.idee li::after,.idee .voie,.idee .voie::after,.idee .cat,.idee .lignes,.idee td::after{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.idee ol,.idee ul{list-style:none;margin:0;padding:0}
+.idee li{margin:0;padding:0}
+.idee .it{display:block}
+.idee .it::first-letter,.idee .quoi::first-letter{text-transform:uppercase}
+.idee thead th{font-variant-caps:all-small-caps;letter-spacing:.07em;font-weight:500;font-size:1.04rem;line-height:1.22;color:var(--ardoise);padding:0 0 .55rem;align-self:end}
+
+/* 1. lectures : trois voies, une issue */
+.idee-lectures tbody{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--g)}
+.idee-lectures .voie{display:grid;grid-row:1/span 3;grid-template-rows:subgrid;row-gap:0;padding:0 0 1.1rem}
+.idee-lectures .voie th{border-top:3px solid var(--nuit);padding:.55rem 0 .75rem}
+.idee-lectures .resp{padding:0 0 .9rem}
+.idee-lectures .qui{display:block;font-size:1.2rem;line-height:1.25;font-weight:600;color:var(--nuit);margin:0 0 .2rem}
+.idee-lectures .quoi{display:block}
+.idee-lectures .dans{border-top:1px solid var(--filet-fort);padding:.65rem 0 0}
+.idee-lectures .issue{grid-column:1/-1;grid-row:4;position:relative;margin-top:26px;display:grid;grid-template-columns:minmax(0,19rem) minmax(0,1fr);column-gap:var(--g);align-items:center;background:var(--nuit);padding:1rem 1.3rem 1.05rem}
+.idee-lectures .issue::before{content:"";position:absolute;left:calc((100% - 2*var(--g))/6);right:calc((100% - 2*var(--g))/6);top:-26px;height:26px;background:linear-gradient(var(--nuit),var(--nuit)) left top/1.5px 13px no-repeat,linear-gradient(var(--nuit),var(--nuit)) right top/1.5px 13px no-repeat,linear-gradient(var(--nuit),var(--nuit)) center top/1.5px 26px no-repeat,linear-gradient(var(--nuit),var(--nuit)) left 12px/100% 1.5px no-repeat}
+.idee-lectures .issue th{grid-column:1;grid-row:1;color:var(--clair)}
+.idee-lectures .issue .sous{grid-column:1;grid-row:2;color:var(--calcaire);font-weight:500;font-size:1.1rem;line-height:1.3;padding-top:.15rem}
+.idee-lectures .issue .texte{grid-column:2;grid-row:1/span 2;color:var(--calcaire);font-size:1.1rem;line-height:1.4}
+
+/* 2. causes : questions numérotées, chaque « non » appelle sa correction */
+.idee-causes thead{position:static;width:auto;height:auto;overflow:visible;clip:auto;display:block}
+.idee-causes thead tr,.idee-causes tbody tr{display:grid;grid-template-columns:2.1rem minmax(0,1fr) minmax(0,1.2fr) minmax(0,1.08fr);column-gap:1.4rem}
+.idee-causes thead tr::before,.idee-causes .issue::before{content:""}
+.idee-causes tbody{display:block;counter-reset:cause;border-top:1px solid var(--nuit)}
+.idee-causes tbody tr{padding:.85rem 0 .9rem;border-bottom:1px solid var(--filet)}
+.idee-causes .q{counter-increment:cause}
+.idee-causes .q::before{content:counter(cause);font-size:1.8rem;line-height:.92;font-weight:500;color:var(--ton2);font-variant-numeric:lining-nums}
+.idee-causes tbody th{font-variant-caps:normal;letter-spacing:0;font-size:1.14rem;font-weight:600;line-height:1.3;color:var(--nuit)}
+.idee-causes td.non::before{display:none}
+.idee-causes td.rep{position:relative;padding-left:2rem;color:var(--nuit);font-weight:500}
+.idee-causes td.rep::before{content:"";display:block;position:absolute;left:0;top:.68em;width:1.15rem;height:1.5px;margin:0;background:var(--nuit)}
+.idee-causes td.rep::after{content:"";position:absolute;left:.68rem;top:calc(.68em - 3px);width:7px;height:7px;border-top:1.5px solid var(--nuit);border-right:1.5px solid var(--nuit);transform:rotate(45deg)}
+.idee-causes .issue{border-bottom:0;background:var(--bande);margin-top:.1rem}
+.idee-causes .issue .rep{padding-right:.9rem}
+.idee-causes .issue th{font-variant-caps:all-small-caps;letter-spacing:.07em;font-weight:500;font-size:1.12rem;color:var(--nuit)}
+
+/* 3. paliers : niveaux montants, voies parallèles, issue */
+.idee-paliers tbody{grid-template-columns:minmax(0,1fr) minmax(0,15.5rem);column-gap:var(--g)}
+.idee-paliers .paliers{grid-column:1/-1;margin:0 0 1.9rem}
+.idee-paliers .paliers th{color:var(--ardoise);padding:0 0 .85rem}
+.idee-paliers .marches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:auto auto;column-gap:.55rem}
+.idee-paliers .marches li{display:grid;grid-row:1/span 2;grid-template-rows:subgrid;font-size:1.08rem;font-weight:500;line-height:1.25;color:var(--nuit)}
+.idee-paliers .marches li::before{content:"";align-self:end;height:calc(.85rem + var(--k)*1.15rem);background:var(--nuit);margin:0 0 .5rem}
+.idee-paliers .voie{grid-column:1;position:relative;display:grid;grid-template-columns:minmax(0,16.2rem) minmax(0,1fr);column-gap:1.1rem;align-items:baseline;border-top:5px solid var(--ton2);padding:.6rem 0 1.05rem}
+.idee-paliers .voie::after{content:"";position:absolute;left:100%;top:-5px;width:var(--g);height:5px;background:var(--ton2)}
+.idee-paliers .issue{grid-column:2;grid-row:2/span 3;display:flex;flex-direction:column;justify-content:center;background:var(--nuit);padding:1rem 1.2rem 1.1rem}
+.idee-paliers .issue th{color:var(--clair);padding:0 0 .45rem}
+.idee-paliers .issue td{color:var(--calcaire);font-size:1.1rem;line-height:1.4}
+
+/* 4. traverse : trois catégories en colonnes, sept lignes qui les traversent */
+.idee-traverse tbody{display:block}
+.idee-traverse .cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto auto;column-gap:var(--g)}
+.idee-traverse .cat{display:grid;grid-row:1/span 3;grid-template-rows:subgrid;row-gap:.7rem;background:var(--bande);padding:.8rem 1rem 1rem}
+.idee-traverse .trav th{padding:1.2rem 0 .15rem}
+.idee-traverse .trav .sous{color:var(--ardoise);padding:0 0 .75rem}
+.idee-traverse .lignes{background:linear-gradient(var(--bande),var(--bande)) left top/calc((100% - 2*var(--g))/3) 100% no-repeat,linear-gradient(var(--bande),var(--bande)) center top/calc((100% - 2*var(--g))/3) 100% no-repeat,linear-gradient(var(--bande),var(--bande)) right top/calc((100% - 2*var(--g))/3) 100% no-repeat}
+.idee-traverse .bandes{display:none}
+.idee-traverse .lignes ul{padding:.5rem 0 .85rem}
+.idee-traverse .lignes li{padding:.5rem 1rem 0;font-size:1.08rem;font-weight:500;line-height:1.25;color:var(--nuit)}
+.idee-traverse .lignes li::after{content:"";display:block;height:9px;margin:.3rem -1rem 0;background:radial-gradient(circle at center,var(--nuit) 0 3.6px,transparent 4.2px) left center/calc((100% - 2*var(--g))/3) 100% no-repeat,radial-gradient(circle at center,var(--nuit) 0 3.6px,transparent 4.2px) center center/calc((100% - 2*var(--g))/3) 100% no-repeat,radial-gradient(circle at center,var(--nuit) 0 3.6px,transparent 4.2px) right center/calc((100% - 2*var(--g))/3) 100% no-repeat,linear-gradient(var(--nuit),var(--nuit)) left center/100% 1.5px no-repeat}
+
+/* 5. trans : une piste par transmission ; l'acte est un point, la préparation une durée */
+.idee-trans thead{position:static;width:auto;height:auto;overflow:visible;clip:auto;display:block}
+.idee-trans thead tr,.idee-trans tbody tr{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.1fr) minmax(0,1.55fr);column-gap:var(--g)}
+.idee-trans tbody{display:block;border-top:1px solid var(--nuit)}
+.idee-trans tbody tr{padding:1rem 0 1.1rem;border-bottom:1px solid var(--filet)}
+.idee-trans tbody tr:last-child{border-bottom:0;padding-bottom:.3rem}
+.idee-trans tbody th{font-variant-caps:normal;letter-spacing:0;font-size:1.17rem;font-weight:600;line-height:1.28;color:var(--nuit)}
+.idee-trans td{display:flex;flex-direction:column}
+.idee-trans td::before{display:none!important}
+.idee-trans td::after{content:"";order:-1;height:9px;margin:.3rem 0 .72rem}
+.idee-trans .acte::after{width:calc(100% + var(--g));background:radial-gradient(circle at 4.5px center,var(--nuit) 0 4.2px,transparent 4.8px) left center/100% 100% no-repeat,linear-gradient(var(--filet-fort),var(--filet-fort)) left center/100% 1px no-repeat}
+.idee-trans .constr::after{width:100%;border-radius:0 4px 4px 0;background:var(--ton2)}
+
+/* exemple rempli d'un instrument */
+.exemple{margin:1.9rem 0 2.3rem;padding:1.2rem clamp(1.1rem,3.2vw,2rem) 1.05rem;background:var(--blanc);border-top:2px solid var(--nuit);border-bottom:1px solid var(--filet-fort)}
+.exemple figcaption{margin:0 0 .2rem}
+.exemple .tableau{margin:.95rem 0 .4rem}
+.exemple .tableau thead th{border-top:0;padding-top:.3rem}
+.exemple .tableau tbody tr:last-child>*{border-bottom-color:var(--filet)}
+.exemple .figure-source{margin:.95rem 0 0}
+
+@media (max-width:899px){
+  .idee-causes thead tr,.idee-causes tbody tr{grid-template-columns:1.8rem minmax(0,1.14fr) minmax(0,1.12fr) minmax(0,1fr);column-gap:1.05rem}
+  .idee-paliers tbody{grid-template-columns:minmax(0,1fr) minmax(0,13rem)}
+  .idee-paliers .voie{grid-template-columns:1fr;row-gap:.2rem}
+  .idee-lectures .issue{grid-template-columns:minmax(0,13rem) minmax(0,1fr)}
+}
+@media (max-width:639px){
+  .barres tbody{grid-template-columns:1fr;row-gap:1.45rem}
+  .barres tbody th{min-height:0;font-size:1.16rem}
+  .figure-t{font-size:1.3rem}
+  .liste thead tr,.liste tbody tr{grid-template-columns:1fr;row-gap:.38rem}
+  .liste thead th:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+  .liste tbody tr{padding:.7rem 0 .75rem}
+  .idee tbody th{font-size:1.16rem}
+  .idee td[data-label]::before{font-size:1.1rem}
+  .idee-lectures tbody{grid-template-columns:1fr}
+  .idee-lectures .voie{display:block;grid-row:auto;padding:0 0 1.25rem}
+  .idee-lectures .issue{grid-row:auto;grid-template-columns:1fr;margin-top:18px;padding:.95rem 1rem 1rem}
+  .idee-lectures .issue::before{left:calc(50% - .75px);right:auto;width:1.5px;top:-18px;height:18px;background:var(--nuit)}
+  .idee-lectures .issue th,.idee-lectures .issue .sous,.idee-lectures .issue .texte{grid-column:1;grid-row:auto}
+  .idee-lectures .issue .texte{padding-top:.5rem}
+  .idee-causes thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+  .idee-causes tbody tr{grid-template-columns:1.9rem minmax(0,1fr);column-gap:.7rem;row-gap:.5rem;padding:.9rem 0 1rem}
+  .idee-causes tbody tr>*{grid-column:2}
+  .idee-causes .q::before,.idee-causes .issue::before{grid-column:1;grid-row:1/span 3}
+  .idee-causes td.non::before{display:block}
+  .idee-causes td.rep{padding-left:0}
+  .idee-causes td.rep::before{content:attr(data-label);position:static;width:auto;height:auto;background:none;margin:0 0 .2rem}
+  .idee-causes td.rep::after{display:none}
+  .idee-causes .issue{padding:.9rem .8rem 1rem 0}
+  .idee-causes .issue .rep{padding-right:0}
+  .idee-paliers tbody{grid-template-columns:1fr}
+  .idee-paliers .marches{column-gap:.4rem}
+  .idee-paliers .marches li{font-size:clamp(.9rem,4.1vw,1.02rem)}
+  .idee-paliers .voie::after{display:none}
+  .idee-paliers .issue{grid-column:1;grid-row:auto;margin-top:.3rem}
+  .idee-traverse .cats{grid-template-columns:1fr;grid-template-rows:none;row-gap:.6rem}
+  .idee-traverse .cat{display:block;grid-row:auto}
+  .idee-traverse .cat td{padding-top:.55rem}
+  .idee-traverse .bandes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--g);margin:0;padding:.55rem 0 0;font-variant-caps:all-small-caps;letter-spacing:.06em;font-size:1.04rem;line-height:1.15;color:var(--ardoise);text-align:center}
+  .idee-traverse .lignes li{padding:.55rem .55rem 0;font-size:1.06rem}
+  .idee-traverse .lignes li::after{margin:.3rem -.55rem 0}
+  .idee-trans thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+  .idee-trans tbody tr{grid-template-columns:1fr;row-gap:.75rem;padding:1rem 0 1.15rem}
+  .idee-trans td::before{display:block!important;order:-2}
+  .idee-trans .acte::after{width:100%}
+  .idee-trans td::after{margin:.35rem 0 .55rem}
+}
+@media (forced-colors:active){
+  .figure .barre.piste{background:Canvas;outline:1px solid GrayText}
+  .barres .s1 .barre>span,.liste tr.fort .barre>span{background:CanvasText}
+  .barres .s2 .barre>span,.liste .barre>span{background:GrayText}
+  .idee .issue{outline:1px solid CanvasText}
+}
+@media print{
+  .figure,.exemple{break-inside:avoid;margin:6mm 0 7mm}
+  .figure-t{font-size:12.5pt}
+  .figure .val{font-size:11pt}
+  .figure-source{font-size:9pt}
+  .idee td,.liste tbody th,.idee-lectures .issue .texte,.idee-paliers .issue td{font-size:9.8pt}
+  .idee tbody th,.idee thead th,.liste thead th,.idee td[data-label]::before{font-size:10pt}
+  .idee-lectures .qui,.idee-causes tbody th,.idee-trans tbody th{font-size:10.6pt}
+  .idee-causes .issue th{font-size:10pt}
+  .idee-paliers .marches li,.idee-traverse .lignes li{font-size:10pt}
+  .exemple{background:none;padding:4mm 0 3mm}
+}
 </style>
 </head>
 <body>
@@ -497,7 +697,7 @@ a.ref-liste:hover{text-decoration:underline}
 <p class="signataire"><span class="nom">Mehdi El Idrissi</span> <span class="role">Managing Partner, Alides</span></p>
 </div>
 <div class="couverture-pied">
-<dl class="reperes"><div><dt>Lecture</dt><dd>65 minutes</dd></div><div><dt>Résumé</dt><dd>2 minutes</dd></div></dl>
+<dl class="reperes"><div><dt>Lecture</dt><dd>70 minutes</dd></div><div><dt>Résumé</dt><dd>2 minutes</dd></div></dl>
 <a class="entrer" href="#resume">Commencer par le résumé</a>
 </div>
 </div>
@@ -549,12 +749,12 @@ a.ref-liste:hover{text-decoration:underline}
 <nav class="sommaire" id="sommaire" aria-labelledby="sommaire-h"><h2 id="sommaire-h">Sommaire</h2>
 <ol>
 <li><a href="#editorial"><span class="r">Éditorial</span><span class="t">La hauteur n’est pas une distance</span><span class="d">3 min</span></a></li>
-<li><a href="#article-1"><span class="r n" aria-hidden="true">1</span><span class="sr-only">Article 1 : </span><span class="t">Une décision, trois lectures</span><span class="d">10 min</span></a></li>
-<li><a href="#article-2"><span class="r n" aria-hidden="true">2</span><span class="sr-only">Article 2 : </span><span class="t">Piloter : ce qui remonte, et à quel titre</span><span class="d">9 min</span></a></li>
-<li><a href="#article-3"><span class="r n" aria-hidden="true">3</span><span class="sr-only">Article 3 : </span><span class="t">Saisir : dire oui, ou non, à temps</span><span class="d">9 min</span></a></li>
-<li><a href="#article-4"><span class="r n" aria-hidden="true">4</span><span class="sr-only">Article 4 : </span><span class="t">Nommer ses vulnérabilités</span><span class="d">9 min</span></a></li>
-<li><a href="#article-5"><span class="r n" aria-hidden="true">5</span><span class="sr-only">Article 5 : </span><span class="t">Transmettre : on hérite d’une manière de décider</span><span class="d">10 min</span></a></li>
-<li><a href="#instruments"><span class="r">Instruments</span><span class="t">Pour décider et suivre</span><span class="d">9 min</span></a></li>
+<li><a href="#article-1"><span class="r n" aria-hidden="true">1</span><span class="sr-only">Article 1 : </span><span class="t">Une décision, trois lectures</span><span class="d">12 min</span></a></li>
+<li><a href="#article-2"><span class="r n" aria-hidden="true">2</span><span class="sr-only">Article 2 : </span><span class="t">Piloter : ce qui remonte, et à quel titre</span><span class="d">10 min</span></a></li>
+<li><a href="#article-3"><span class="r n" aria-hidden="true">3</span><span class="sr-only">Article 3 : </span><span class="t">Saisir : dire oui, ou non, à temps</span><span class="d">10 min</span></a></li>
+<li><a href="#article-4"><span class="r n" aria-hidden="true">4</span><span class="sr-only">Article 4 : </span><span class="t">Nommer ses vulnérabilités</span><span class="d">10 min</span></a></li>
+<li><a href="#article-5"><span class="r n" aria-hidden="true">5</span><span class="sr-only">Article 5 : </span><span class="t">Transmettre : on hérite d’une manière de décider</span><span class="d">12 min</span></a></li>
+<li><a href="#instruments"><span class="r">Instruments</span><span class="t">Pour décider et suivre</span><span class="d">11 min</span></a></li>
 <li><a href="#conclusion"><span class="r">Conclusion</span><span class="t">Ce qu’une décision a dû surmonter</span><span class="d">3 min</span></a></li>
 <li><a href="#sources"><span class="r">Annexe</span><span class="t">Sources</span><span class="d"></span></a></li>
 </ol></nav>
@@ -591,6 +791,17 @@ a.ref-liste:hover{text-decoration:underline}
 <p class="tc">La lec­ture du conseil confronte la pro­po­si­tion aux autres emplois pos­sibles des res­sources. Elle appré­cie le prix, la soli­dité du finan­ce­ment et la capa­cité d’exé­cu­tion. Elle iden­ti­fie aussi les deux ou trois hypo­thèses dont dépend la valeur de l’opé­ra­tion et les évé­ne­ments qui impo­se­raient de revoir les choix retenus.</p>
 <p class="tc">À l’issue de cette confron­ta­tion, le groupe peut ache­ter un péri­mètre plus res­treint, modi­fier le finan­ce­ment, ren­for­cer l’équipe d’inté­gra­tion, dif­fé­rer ou renon­cer. La cible est la même ; l’opé­ra­tion ne l’est plus nécessairement.</p>
 <p class="tc">Ces lec­tures ne créent aucun droit de veto sup­plé­men­taire : les pou­voirs demeurent ceux des organes com­pé­tents. Mais elles modi­fient ce à quoi l’on dit oui.</p>
+<figure class="figure idee idee-lectures large" id="figure-1" aria-labelledby="figure-1-t">
+<figcaption><p class="figure-n"><span class="pc">Figure</span> 1</p>
+<p class="figure-t" id="figure-1-t">La même acquisition se lit à trois titres, et chaque lecture peut en changer les termes</p></figcaption>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Lecture</th><th scope="col" role="columnheader">Qui en répond, et de quoi</th><th scope="col" role="columnheader">Dans le cas de l’acquisition</th></tr></thead><tbody role="rowgroup">
+<tr role="row" class="voie"><th scope="row" role="rowheader">Lecture de l’entreprise</th><td role="cell" class="resp"><span class="qui">La direction générale<span class="sr-only"> :</span></span> <span class="quoi">la pertinence de l’opération et la capacité de l’entreprise à la conduire.</span></td><td role="cell" class="dans" data-label="Dans le cas de l’acquisition">Faut-il acheter l’ensemble ou seulement le réseau de distribution ? Qui dirigera les activités réunies dans dix-huit mois ?</td></tr>
+<tr role="row" class="voie"><th scope="row" role="rowheader">Lecture des actionnaires</th><td role="cell" class="resp"><span class="qui">Les actionnaires<span class="sr-only"> :</span></span> <span class="quoi">ce qu’ils entendent faire de leur capital.</span></td><td role="cell" class="dans" data-label="Dans le cas de l’acquisition">L’acquisition renforce-t-elle une concentration patrimoniale déjà élevée ? Faut-il associer un partenaire ou limiter la dette ?</td></tr>
+<tr role="row" class="voie"><th scope="row" role="rowheader">Lecture du conseil</th><td role="cell" class="resp"><span class="qui">Le conseil<span class="sr-only"> :</span></span> <span class="quoi">le bien-fondé de la décision, ses hypothèses et sa mise en œuvre.</span></td><td role="cell" class="dans" data-label="Dans le cas de l’acquisition">Le prix, le financement et la capacité d’exécution sont-ils solides ? De quelles hypothèses dépend la valeur de l’opération ?</td></tr>
+<tr role="row" class="issue"><th scope="row" role="rowheader">À l’issue de la confrontation</th><td role="cell" class="sous">Ce que le groupe peut décider</td><td role="cell" class="texte">Acheter un périmètre plus restreint, modifier le financement, renforcer l’équipe d’intégration, différer ou renoncer.</td></tr>
+</tbody></table>
+</figure>
 <h3 id="article-1-une-lecture-disparait-sans-que-personne-l-ait-ecartee">Une lecture disparaît sans que personne l’ait écartée</h3>
 <p class="tc">Supposons que la lec­ture des action­naires ait été omise. Deux ans après l’acqui­si­tion, la sœur du fon­da­teur, déten­trice d’un cin­quième du capi­tal, a besoin de liqui­di­tés. Or les enga­ge­ments de finan­ce­ment limitent les dis­tri­bu­tions. Elle approu­vait le déve­lop­pe­ment inter­na­tio­nal ; elle découvre la contrainte qu’il impose à son patri­moine. Le désac­cord porte alors sur un sacri­fice qui n’avait jamais été explicité.</p>
 <p class="tc">Supposons que la mise à l’épreuve par le conseil ait été insuf­fi­sante. Le diri­geant de la société acquise part au qua­trième mois. Une partie essen­tielle du projet repo­sait sur son main­tien, mais cette dépen­dance était restée enfouie dans le dos­sier. Son départ est traité comme un pro­blème de recru­te­ment alors qu’il remet en cause le calen­drier d’inté­gra­tion et les syner­gies attendues.</p>
@@ -598,7 +809,7 @@ a.ref-liste:hover{text-decoration:underline}
 <p class="tc">Le risque ne vient donc pas tou­jours d’un diri­geant qui ferait taire ses action­naires. Il vient de la res­pon­sa­bi­lité qui cesse d’être exa­mi­née pour elle-même.</p>
 <p class="tc">Cinq méca­nismes per­mettent de com­prendre cette dis­pa­ri­tion sans sup­po­ser un fon­da­teur auto­ri­taire ni une équipe complaisante.</p>
 <p class="tc"><strong>L’information est préparée pour une seule question.</strong> Le dos­sier docu­mente le marché, les syner­gies et le prix, mais per­sonne n’a évalué l’effet sur la concen­tra­tion du patri­moine, les dis­tri­bu­tions ou la dis­po­ni­bi­lité des équipes. Une lec­ture dont l’infor­ma­tion n’a pas été pré­pa­rée entre dans la dis­cus­sion avec un désa­van­tage, y com­pris lorsque ses pré­occu­pa­tions sont qualitatives.</p>
-<p class="tc"><strong>Personne n’est chargé de la porter.</strong> Chacun sup­pose que le fon­da­teur a déjà consi­déré l’ensemble, et l’action­naire qui ne tra­vaille pas dans le groupe hésite à inter­ve­nir sur une opé­ra­tion qu’il connaît moins bien. Un guide des­tiné aux action­naires fami­liaux observe que les asso­ciés qui ont une culture éco­no­mique ou tra­vaillent dans l’entre­prise sont tentés de reven­di­quer un droit à la parole qu’ils dénient aux autres<a class="ref" href="#source-6" data-loc="p. 6"><span class="sr-only">Source </span>6<span class="ref-loc">, p. 6</span></a>. Un cabi­net saou­dien fait un constat voisin dans le Golfe : les pro­prié­taires qui ne dirigent pas reçoivent peu d’infor­ma­tion, et l’écart d’infor­ma­tion devient un écart de confiance<a class="ref" href="#source-5" data-loc="p. 5"><span class="sr-only">Source </span>5<span class="ref-loc">, p. 5</span></a>. Quant au conseil, il reçoit une pro­po­si­tion pré­sen­tée comme déjà conve­nue. L’absence d’objec­tion res­semble alors à un accord.</p>
+<p class="tc"><strong>Personne n’est chargé de la porter.</strong> Chacun sup­pose que le fon­da­teur a déjà consi­déré l’ensemble, et l’action­naire qui ne tra­vaille pas dans le groupe hésite à inter­ve­nir sur une opé­ra­tion qu’il connaît moins bien. Le guide de Family &amp; Co des­tiné aux action­naires fami­liaux observe que les asso­ciés qui ont une culture éco­no­mique ou tra­vaillent dans l’entre­prise sont tentés de reven­di­quer un droit à la parole qu’ils dénient aux autres<a class="ref" href="#source-6" data-loc="p. 6"><span class="sr-only">Source </span>6<span class="ref-loc">, p. 6</span></a>. Parmi les répon­dants à l’auto­diag­nos­tic de ce cabi­net, 90 % disent faire face à un risque de divi­sion entre action­naires, et 82 % jugent le fonc­tion­ne­ment de leur action­na­riat peu ou pas adapté au pilo­tage de leur projet<a class="ref" href="#source-6" data-loc="p. 10 et 12"><span class="sr-only">Source </span>6<span class="ref-loc">, p. 10 et 12</span></a>. The Business Family House, cabi­net saou­dien, fait un constat voisin dans le Golfe : les pro­prié­taires qui ne dirigent pas reçoivent peu d’infor­ma­tion, et l’écart d’infor­ma­tion devient un écart de confiance<a class="ref" href="#source-5" data-loc="p. 5"><span class="sr-only">Source </span>5<span class="ref-loc">, p. 5</span></a>. Quant au conseil, il reçoit une pro­po­si­tion pré­sen­tée comme déjà conve­nue. L’absence d’objec­tion res­semble alors à un accord.</p>
 <p class="tc"><strong>L’objection expose celui qui la formule.</strong> Contre­dire l’opé­ra­tion peut être com­pris comme contre­dire celui qui l’a voulue. Kaplan et Mikes relèvent qu’une équipe tait d’autant plus volon­tiers ses réserves qu’elle est conduite par une per­son­na­lité forte<a class="ref" href="#source-9"><span class="sr-only">Source </span>9</a>. La loyauté et l’admi­ra­tion suf­fisent à rendre la réserve dif­fi­cile ; la crainte n’est pas nécessaire.</p>
 <p class="tc"><strong>Le mandat reste implicite.</strong> Le direc­teur finan­cier est inter­rogé sur le mon­tage ban­caire sans savoir si l’on attend aussi de lui qu’il mette en cause la concen­tra­tion du patri­moine fami­lial ou la capa­cité d’inté­gra­tion. Une com­pé­tence dis­po­nible ne devient une contri­bu­tion que si son titu­laire est auto­risé à s’en servir.</p>
 <p class="tc"><strong>L’arbitrage efface ce qu’il a écarté.</strong> Le compte rendu conserve la déci­sion et les objec­tifs ; il perd la meilleure objec­tion, la raison pour laquelle elle n’a pas pré­valu et les cir­cons­tances dans les­quelles elle rede­vien­drait déterminante.</p>
@@ -615,7 +826,7 @@ a.ref-liste:hover{text-decoration:underline}
 <h3 id="article-1-la-contradiction-s-organise-sans-perdre-la-vitesse">La contradiction s’organise sans perdre la vitesse</h3>
 <p class="tc">L’objec­tion du fon­da­teur est sérieuse : si chaque déci­sion exige trois exa­mens, le groupe perdra l’un de ses avan­tages. Cette dis­ci­pline mobi­lise aussi des per­sonnes rares, ouvre cer­taines infor­ma­tions patri­mo­niales et demande au diri­geant d’entendre devant d’autres une objec­tion qu’il peut écarter.</p>
 <p class="tc">Elle doit donc être pro­por­tion­née. Nous pro­po­sons de la réser­ver aux déci­sions qui trans­forment dura­ble­ment l’expo­si­tion des pro­prié­taires ou les capa­ci­tés du groupe : une acqui­si­tion signi­fi­ca­tive, un endet­te­ment struc­tu­rant, une ces­sion majeure, la nomi­na­tion à la tête d’une acti­vité déter­mi­nante. Les choix cou­rants relèvent, eux, des délé­ga­tions établies.</p>
-<p class="tc">L’examen peut tenir dans une réunion pré­pa­rée à partir d’un dos­sier commun, car sa qua­lité se juge à ce qu’il permet de sou­le­ver, de modi­fier et de suivre. L’étude publiée par McKinsey en 2023 décrit d’ailleurs, chez des entre­prises fami­liales per­for­mantes, une capa­cité à déci­der rapi­de­ment lorsque la famille s’accorde et à exa­mi­ner les dif­fé­rents points de vue lorsqu’elle diverge<a class="ref" href="#source-2" data-loc="p. 10"><span class="sr-only">Source </span>2<span class="ref-loc">, p. 10</span></a>. Ce constat ne démontre pas l’effet de notre pro­po­si­tion ; il rap­pelle que vitesse et examen ne s’excluent pas.</p>
+<p class="tc">L’examen peut tenir dans une réunion pré­pa­rée à partir d’un dos­sier commun, car sa qua­lité se juge à ce qu’il permet de sou­le­ver, de modi­fier et de suivre. L’étude publiée par McKinsey en 2023 décrit d’ailleurs, chez des entre­prises fami­liales per­for­mantes, des déci­sions qui restent très influen­cées par une per­sonne ou par quelques membres de la famille malgré l’exis­tence de comi­tés d’inves­tis­se­ment, mais aussi une capa­cité à déci­der rapi­de­ment lorsque la famille s’accorde et à exa­mi­ner les dif­fé­rents points de vue lorsqu’elle diverge<a class="ref" href="#source-2" data-loc="p. 10"><span class="sr-only">Source </span>2<span class="ref-loc">, p. 10</span></a>. Ce constat ne démontre pas l’effet de notre pro­po­si­tion ; il rap­pelle que vitesse et examen ne s’excluent pas.</p>
 <p class="tc">Le fon­da­teur conserve sa connais­sance du ter­rain, son ini­tia­tive et les pou­voirs atta­chés à ses fonc­tions. Il orga­nise les condi­tions dans les­quelles cha­cune de ses res­pon­sa­bi­li­tés peut ren­con­trer une objec­tion réelle. Celui qui s’y tient se recon­naît à quelques gestes : il dit à quel titre il parle, donne à deux ou trois per­sonnes le droit de le contre­dire et revient un an plus tard sur l’objec­tion qu’il avait écartée.</p>
 <p class="tc">L’exi­gence n’est pas qu’il pense trois fois la déci­sion. C’est que cha­cune des trois lec­tures puisse la faire changer.</p>
 <div class="question plein"><p>Lors de votre dernière décision majeure, laquelle des trois lectures n’a pas eu de voix, et qui aurait pu la porter ?</p></div>
@@ -643,21 +854,11 @@ a.ref-liste:hover{text-decoration:underline}
 <p class="tc">Supposons que le direc­teur de la filiale fixe une remise com­mer­ciale conforme aux marges auto­ri­sées. Le fon­da­teur, sol­li­cité par le client, accorde une autre condi­tion et la trans­met direc­te­ment à l’équipe de vente. Le direc­teur conserve sa fonc­tion ; son équipe vient d’apprendre où se trouve l’arbi­trage effectif.</p>
 <p class="tc">À la pro­chaine négo­cia­tion, elle atten­dra. Lui aussi.</p>
 <p class="tc">Le fon­da­teur peut avoir raison sur le prix ; la manière d’inter­ve­nir a néan­moins modi­fié le mandat. S’il estime que le cadre pro­duit de mau­vaises déci­sions, il lui revient de le revoir avec son titu­laire et de faire connaître la nou­velle règle. Une urgence peut jus­ti­fier une reprise ponc­tuelle ; son motif, sa portée et sa fin doivent être explicites.</p>
-<p class="tc">La dif­fi­culté est docu­men­tée : une enquête menée en Inde auprès de socié­tés fami­liales ayant un fonds à leur capi­tal relève que les pro­prié­taires y brouillent sou­vent la fron­tière entre gou­ver­ner et opérer<a class="ref" href="#source-4" data-loc="p. 4"><span class="sr-only">Source </span>4<span class="ref-loc">, p. 4</span></a>. À l’inverse, envi­ron 80 % des entre­prises fami­liales les plus per­for­mantes étu­diées par McKinsey en 2023 déclarent dis­po­ser de règles écrites sur les rôles et les res­pon­sa­bi­li­tés des membres de la famille<a class="ref" href="#source-2" data-loc="p. 14"><span class="sr-only">Source </span>2<span class="ref-loc">, p. 14</span></a>. Ces constats décrivent des pra­tiques ; ils ne mesurent pas l’effet d’un mandat tenu.</p>
+<p class="tc">La dif­fi­culté est docu­men­tée : une enquête publiée par McKinsey en 2015, menée en Inde auprès de socié­tés fami­liales ayant un fonds à leur capi­tal relève que les pro­prié­taires y brouillent sou­vent la fron­tière entre gou­ver­ner et opérer<a class="ref" href="#source-4" data-loc="p. 4"><span class="sr-only">Source </span>4<span class="ref-loc">, p. 4</span></a>. À l’inverse, envi­ron 80 % des entre­prises fami­liales les plus per­for­mantes étu­diées par McKinsey en 2023 déclarent dis­po­ser de règles écrites sur les rôles et les res­pon­sa­bi­li­tés des membres de la famille<a class="ref" href="#source-2" data-loc="p. 14"><span class="sr-only">Source </span>2<span class="ref-loc">, p. 14</span></a>. Ces constats décrivent des pra­tiques ; ils ne mesurent pas l’effet d’un mandat tenu.</p>
 <p class="tc">Tenir cette dis­ci­pline peut être dif­fi­cile pour celui dont l’impli­ca­tion directe a construit le groupe. Les tra­vaux de Robert Kegan et Lisa Lahey éclairent cette dif­fi­culté : un objec­tif sin­cère de chan­ge­ment peut être contra­rié par un enga­ge­ment concur­rent et par les convic­tions qui le sou­tiennent. Ils rap­portent le cas d’un diri­geant qui vou­lait mieux délé­guer et n’y par­ve­nait pas : diri­ger sans agir lui-même lui parais­sait un coût sans valeur<a class="ref" href="#source-15" data-loc="p. 215"><span class="sr-only">Source </span>15<span class="ref-loc">, p. 215</span></a>. Appliquée ici, la ques­tion devient : que croit-on pro­té­ger en conser­vant le der­nier mot ? Une rela­tion client, la qua­lité du tra­vail, la répu­ta­tion du groupe ?</p>
 <p class="tc">Cette pré­occu­pa­tion mérite d’être mise à l’épreuve : confier une déci­sion réelle et bornée, assor­tie de cri­tères de suivi, permet d’obser­ver ce que le res­pon­sable sait faire et l’appui dont il a besoin. Le fon­da­teur accepte ainsi un appren­tis­sage dont il ne contrôle pas chaque choix.</p>
 <h3 id="article-2-roles-holding-directeur-financier-chaque-circuit-est-dit">Rôles, holding, directeur financier : chaque circuit est dit</h3>
-<p class="tc">RAPID®, outil de Bain &amp; Company pré­senté par Rogers et Blenko, dis­tingue cinq rôles : recom­man­der, donner un accord requis, contri­buer, déci­der et exécuter<a class="ref" href="#source-10"><span class="sr-only">Source </span>10</a>. Nous nous en ins­pi­rons pour pré­ci­ser six rôles dans le groupe fami­lial, en ajou­tant le por­tage des lectures.</p>
-<figure class="tableau c2 large" id="tableau-1"><table>
-<caption class="sr-only">Rôles, holding, directeur financier : chaque circuit est dit</caption>
-<thead><tr><th scope="col">Rôle</th><th scope="col">Ce qu’il faut établir</th></tr></thead><tbody>
-<tr><th scope="row">Préparer et recommander</th><td>Qui répond de l’instruction et porte une proposition explicite ?</td></tr>
-<tr><th scope="row">Porter une lecture</th><td>Qui examine la décision du point de vue de l’entreprise, des actionnaires ou du conseil ?</td></tr>
-<tr><th scope="row">Être consulté</th><td>Quelle contribution est attendue, avant quelle échéance ?</td></tr>
-<tr><th scope="row">Autoriser</th><td>Quel accord préalable est requis par le cadre applicable ?</td></tr>
-<tr><th scope="row">Décider</th><td>Qui engage l’entreprise, à quel titre et dans les limites de quels pouvoirs ?</td></tr>
-<tr><th scope="row">Exécuter</th><td>Qui conduit la mise en œuvre et rend compte des résultats ?</td></tr>
-</tbody></table></figure>
+<p class="tc">RAPID®, outil de Bain &amp; Company pré­senté par Rogers et Blenko, dis­tingue cinq rôles : recom­man­der, donner un accord requis, contri­buer, déci­der et exécuter<a class="ref" href="#source-10"><span class="sr-only">Source </span>10</a>. Les mêmes auteurs décrivent un construc­teur auto­mo­bile mon­dial où 83 % des res­pon­sables du mar­ke­ting et 64 % des déve­lop­peurs de pro­duits pen­saient chacun déte­nir la déci­sion sur les équi­pe­ments de série<a class="ref" href="#source-10"><span class="sr-only">Source </span>10</a>. Nous nous en ins­pi­rons pour pré­ci­ser six rôles dans le groupe fami­lial : pré­pa­rer et recom­man­der, porter une lec­ture, être consulté, auto­ri­ser, déci­der et exé­cu­ter. Le por­tage des lec­tures est notre ajout ; l’ins­tru­ment 2 dit ce que chaque rôle com­porte et ce qu’il ne confère pas à lui seul.</p>
 <p class="tc">La contri­bu­tion d’un conseil de famille ne vaut pas, à elle seule, auto­ri­sa­tion d’un organe social. De même, le por­teur d’une lec­ture ne reçoit aucun pou­voir sup­plé­men­taire de ce seul fait. Et les déci­sions rele­vant d’un conseil demeurent col­lé­giales. Cette répar­ti­tion ne vaut que si elle cor­res­pond aux règles effec­ti­ve­ment appli­cables au groupe.</p>
 <p class="tc">Pour chaque déci­sion impor­tante, le res­pon­sable connaît le cir­cuit, les limites de son mandat et les évé­ne­ments qui imposent de saisir une autre ins­tance. Une infor­ma­tion trans­mise ne doit pas deve­nir une demande d’auto­ri­sa­tion implicite.</p>
 <p class="tc">La hol­ding expli­cite, elle aussi, sa contri­bu­tion. Le degré d’inter­ven­tion du centre dépend des acti­vi­tés, de leurs besoins et de ses capa­ci­tés propres<a class="ref" href="#source-22"><span class="sr-only">Source </span>22</a>. Dans un por­te­feuille de par­ti­ci­pa­tions auto­nomes, la hol­ding peut concen­trer sa contri­bu­tion sur l’allo­ca­tion du capi­tal, les diri­geants et la super­vi­sion. Dans un groupe indus­triel inté­gré, elle peut aussi appor­ter une valeur durable par les achats, la tech­no­lo­gie ou les opé­ra­tions communes.</p>
@@ -668,6 +869,19 @@ a.ref-liste:hover{text-decoration:underline}
 <h3 id="article-2-le-releve-des-remontees-montre-ou-agir">Le relevé des remontées montre où agir</h3>
 <p class="tc">Nous pro­po­sons de rele­ver, pen­dant quelques semaines, les déci­sions effec­ti­ve­ment remon­tées au fon­da­teur. Pour cha­cune, on note qui dis­po­sait du mandat, pour­quoi elle est remon­tée, à quel titre le fon­da­teur est inter­venu et ce que son inter­ven­tion a changé.</p>
 <p class="tc">L’examen débouche sur une réponse pré­cise : confir­mer une déci­sion réser­vée, cor­ri­ger une limite de délé­ga­tion, four­nir une infor­ma­tion, ren­for­cer une com­pé­tence ou arrê­ter une pra­tique de contour­ne­ment. Le volume des remon­tées ne suffit pas à juger le dis­po­si­tif : cer­taines évitent une erreur impor­tante ; d’autres révèlent un mandat auquel per­sonne ne croit.</p>
+<figure class="figure idee idee-causes large" id="figure-2" aria-labelledby="figure-2-t">
+<figcaption><p class="figure-n"><span class="pc">Figure</span> 2</p>
+<p class="figure-t" id="figure-2-t">Chaque motif de remontée appelle une réponse différente</p></figcaption>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Question</th><th scope="col" role="columnheader">Quand la réponse est non</th><th scope="col" role="columnheader">Ce que le groupe corrige</th></tr></thead><tbody role="rowgroup">
+<tr role="row" class="q"><th scope="row" role="rowheader">L’autorité a-t-elle été donnée ?</th><td role="cell" class="non" data-label="Quand la réponse est non">Personne n’a établi qui pouvait décider, dans quelles limites et avec quelles obligations d’information.</td><td role="cell" class="rep" data-label="Ce que le groupe corrige">Un mandat écrit, connu de ceux qui devront le respecter.</td></tr>
+<tr role="row" class="q"><th scope="row" role="rowheader">Les moyens suivent-ils ?</th><td role="cell" class="non" data-label="Quand la réponse est non">Le responsable peut décider, mais n’a ni le budget ni les personnes pour exécuter.</td><td role="cell" class="rep" data-label="Ce que le groupe corrige">Des ressources allouées, ou un mandat revu.</td></tr>
+<tr role="row" class="q"><th scope="row" role="rowheader">L’information est-elle accessible ?</th><td role="cell" class="non" data-label="Quand la réponse est non">Le fondateur reste seul à connaître un engagement, une contrainte ou une priorité.</td><td role="cell" class="rep" data-label="Ce que le groupe corrige">Une information rendue disponible, avec les règles de confidentialité appropriées.</td></tr>
+<tr role="row" class="q"><th scope="row" role="rowheader">La compétence existe-t-elle ?</th><td role="cell" class="non" data-label="Quand la réponse est non">L’équipe ne sait pas encore instruire ou conduire la décision.</td><td role="cell" class="rep" data-label="Ce que le groupe corrige">Une formation, un recrutement ou un appui.</td></tr>
+<tr role="row" class="q"><th scope="row" role="rowheader">Le mandat est-il crédible ?</th><td role="cell" class="non" data-label="Quand la réponse est non">Le responsable sait qu’une instruction directe du fondateur peut défaire son choix.</td><td role="cell" class="rep" data-label="Ce que le groupe corrige">Une correction qui dépend de celui qui a délégué.</td></tr>
+<tr role="row" class="issue"><th scope="row" role="rowheader">Remontée à bon droit</th><td role="cell" class="non">La décision dépasse le mandat du responsable ou appelle l’intervention d’un autre organe.</td><td role="cell" class="rep">La décision réservée est confirmée.</td></tr>
+</tbody></table>
+</figure>
 <p class="tc">Les seuils de suivi se fixent ensuite devant les bonnes ins­tances. Un écart d’inté­gra­tion peut appe­ler une cor­rec­tion de ges­tion ou remettre en cause une hypo­thèse rete­nue par le conseil. Un besoin de tré­so­re­rie peut rester dans les pou­voirs exis­tants ou néces­si­ter un nouvel enga­ge­ment. Chacun doit donc savoir quand infor­mer, quand pro­po­ser et quand deman­der une déci­sion. Zook et Allen appellent non-négociables les quelques prin­cipes qui tra­duisent une stra­té­gie en déci­sions cohé­rentes ; ils observent que ces prin­cipes rap­prochent la direc­tion du terrain<a class="ref" href="#source-14" data-loc="p. 19"><span class="sr-only">Source </span>14<span class="ref-loc">, p. 19</span></a>. Les limites d’un mandat sont de cette nature.</p>
 <div class="encadre" id="article-2-six-questions-pour-un-directeur-general-exterieur-a-la-famille" role="note"><p class="encadre-titre">Six questions pour un directeur général extérieur à la famille</p>
 <p class="dest">À l’actionnaire :</p>
@@ -709,13 +923,35 @@ a.ref-liste:hover{text-decoration:underline}
 <p class="tc">L’ins­truc­tion com­mence par les condi­tions les plus déci­sives et les plus dou­teuses parmi celles qui doivent être réunies pour que l’option soit la bonne<a class="ref" href="#source-11" data-loc="chap. 8"><span class="sr-only">Source </span>11<span class="ref-loc">, chap. 8</span></a>. Si la valeur de l’acqui­si­tion dépend du main­tien d’une équipe com­mer­ciale ou d’un accès à la dis­tri­bu­tion, cette condi­tion mérite d’être éprou­vée tôt. Celui qui for­mule l’objec­tion aide à défi­nir les élé­ments qui pour­raient lever son doute.</p>
 <p class="tc">Chaque jalon pré­cise le niveau d’enga­ge­ment pos­sible : cer­taines infor­ma­tions per­mettent de pour­suivre la dis­cus­sion ; d’autres sont néces­saires avant de fixer un prix ou d’accep­ter un risque. Une incon­nue impor­tante peut conduire à re­né­go­cier le péri­mètre, deman­der davan­tage de temps ou renon­cer. Les accords et auto­ri­sa­tions requis restent ceux des ins­tances compétentes.</p>
 <p class="tc">Au terme des six semaines, le groupe doit pou­voir répondre en sachant ce qu’il pro­pose, ce qui reste à éta­blir et jusqu’où il est engagé. L’arbi­trage conserve les hypo­thèses déter­mi­nantes, les objec­tions écar­tées et les prio­ri­tés aux­quelles l’opé­ra­tion prend des ressources.</p>
+<figure class="figure idee idee-paliers large" id="figure-3" aria-labelledby="figure-3-t">
+<figcaption><p class="figure-n"><span class="pc">Figure</span> 3</p>
+<p class="figure-t" id="figure-3-t">La réponse attendue fixe le degré d’instruction ; les trois lectures avancent en parallèle</p></figcaption>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Moment</th><th scope="col" role="columnheader">Ce qui s’y joue</th></tr></thead><tbody role="rowgroup">
+<tr role="row" class="paliers"><th scope="row" role="rowheader">La réponse attendue : quatre niveaux d’engagement</th><td role="cell"><ol class="marches"><li style="--k:0"><span class="it">Marque d’intérêt<span class="sr-only"> ;</span></span></li><li style="--k:1"><span class="it">offre indicative<span class="sr-only"> ;</span></span></li><li style="--k:2"><span class="it">exclusivité<span class="sr-only"> ;</span></span></li><li style="--k:3"><span class="it">engagement définitif</span></li></ol></td></tr>
+<tr role="row" class="voie"><th scope="row" role="rowheader">Lecture de l’entreprise</th><td role="cell">La direction examine l’intérêt et la faisabilité de l’opération.</td></tr>
+<tr role="row" class="voie"><th scope="row" role="rowheader">Lecture des actionnaires</th><td role="cell">Les conséquences pour les propriétaires sont préparées.</td></tr>
+<tr role="row" class="voie"><th scope="row" role="rowheader">Lecture du conseil</th><td role="cell">Le conseil identifie les hypothèses et les arbitrages à mettre à l’épreuve.</td></tr>
+<tr role="row" class="issue"><th scope="row" role="rowheader">Au terme des six semaines</th><td role="cell">Le groupe sait ce qu’il propose, ce qui reste à établir et jusqu’où il est engagé.</td></tr>
+</tbody></table>
+</figure>
 <p class="tc">Cette ins­truc­tion ne freine pas l’ambi­tion : Kaplan et Mikes relèvent qu’un dis­po­si­tif de maî­trise des risques de stra­té­gie, fondé sur la dis­cus­sion ouverte, permet d’entre­prendre des pro­jets plus ris­qués et plus rému­né­ra­teurs que ceux de concur­rents moins bien armés<a class="ref" href="#source-9"><span class="sr-only">Source </span>9</a>.</p>
 <h3 id="article-3-refuser-et-ceder-demandent-la-meme-discipline">Refuser et céder demandent la même discipline</h3>
 <p class="tc">Un refus ins­truit conserve une infor­ma­tion utile : un prix trop élevé, une capa­cité absente, une expo­si­tion exces­sive ou une autre prio­rité jugée pré­fé­rable. Le groupe sait ce qui devrait chan­ger pour réexa­mi­ner la pro­po­si­tion. Il regarde éga­le­ment le coût du refus : lais­ser un concur­rent ache­ter peut modi­fier les condi­tions dans les­quelles il pour­sui­vra sa propre stratégie.</p>
 <p class="tc">La ces­sion appelle le même examen. Conser­ver une acti­vité mobi­lise du capi­tal, des diri­geants et de l’atten­tion. Ces res­sources doivent pou­voir être com­pa­rées à d’autres usages, même lorsque l’acti­vité appar­tient depuis long­temps à la famille.</p>
-<p class="tc">Dans l’étude McKinsey de 2023, envi­ron 60 % des entre­prises fami­liales les plus per­for­mantes déclarent avoir déplacé plus de 30 % de leur capi­tal entre métiers ou régions en cinq ans, contre 20 % des autres<a class="ref" href="#source-2" data-loc="p. 12"><span class="sr-only">Source </span>2<span class="ref-loc">, p. 12</span></a>. Cette asso­cia­tion ne démontre pas l’effet propre de la réallo­ca­tion ; elle montre que la conti­nuité d’un action­na­riat fami­lial peut s’accom­pa­gner de trans­for­ma­tions impor­tantes du portefeuille.</p>
+<p class="tc">Dans l’étude McKinsey de 2023, envi­ron 60 % des entre­prises fami­liales les plus per­for­mantes déclarent avoir déplacé plus de 30 % de leur capi­tal entre métiers ou régions en cinq ans, contre 20 % des autres<a class="ref" href="#source-2" data-loc="p. 12"><span class="sr-only">Source </span>2<span class="ref-loc">, p. 12</span></a>. Elles sont aussi plus nom­breuses à avoir mené au moins une grande opé­ra­tion en dix ans : 58 %, contre 36 %<a class="ref" href="#source-2" data-loc="p. 11"><span class="sr-only">Source </span>2<span class="ref-loc">, p. 11</span></a>. Ces asso­cia­tions ne démontrent pas l’effet propre de la réallo­ca­tion ou de ces opé­ra­tions ; elles montrent que la conti­nuité d’un action­na­riat fami­lial peut s’accom­pa­gner de trans­for­ma­tions impor­tantes du por­te­feuille. Presque toutes asso­cient d’ailleurs des diri­geants exté­rieurs à la famille à la stra­té­gie de por­te­feuille : 95 %, contre 85 % des autres<a class="ref" href="#source-2" data-loc="p. 15"><span class="sr-only">Source </span>2<span class="ref-loc">, p. 15</span></a>.</p>
+<figure class="figure barres" id="figure-4" aria-labelledby="figure-4-t" style="--val:7.2rem">
+<figcaption><p class="figure-n"><span class="pc">Figure</span> 4</p>
+<p class="figure-t" id="figure-4-t">Les entreprises familiales les plus performantes mènent plus souvent de grandes opérations et déplacent davantage leur capital</p></figcaption>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Mesure</th><th scope="col" role="columnheader">Entreprises familiales les plus performantes</th><th scope="col" role="columnheader">Autres entreprises familiales</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><th scope="row" role="rowheader">Part ayant mené au moins une grande opération en dix ans</th><td role="cell" class="s1" data-label="Entreprises familiales les plus performantes"><span class="barre piste" aria-hidden="true"><span style="width:58%"></span></span><span class="val">58 %</span></td><td role="cell" class="s2" data-label="Autres entreprises familiales"><span class="barre piste" aria-hidden="true"><span style="width:36%"></span></span><span class="val">36 %</span></td></tr>
+<tr role="row"><th scope="row" role="rowheader">Part ayant déplacé plus de 30 % de leur capital en cinq ans</th><td role="cell" class="s1" data-label="Entreprises familiales les plus performantes"><span class="barre piste" aria-hidden="true"><span style="width:60%"></span></span><span class="val">environ 60 %</span></td><td role="cell" class="s2" data-label="Autres entreprises familiales"><span class="barre piste" aria-hidden="true"><span style="width:20%"></span></span><span class="val">20 %</span></td></tr>
+</tbody></table>
+<p class="figure-source">Source : McKinsey &amp; Company, 2023<a class="ref" href="#source-2" data-loc="p. 11 et 12"><span class="sr-only">Source </span>2<span class="ref-loc">, p. 11 et 12</span></a>.</p>
+</figure>
 <p class="tc">Au Maroc, le code de gou­ver­nance de 2008 envi­sa­geait déjà la ces­sion totale ou par­tielle dans le cadre de la trans­mis­sion, lorsque la relève fami­liale n’était pas dis­po­nible ou adaptée<a class="ref" href="#source-1" data-loc="p. 15"><span class="sr-only">Source </span>1<span class="ref-loc">, p. 15</span></a> ; sa mise à jour de 2025, des­ti­née aux petites et moyennes entre­prises, demande au chef d’entre­prise de pré­pa­rer la trans­mis­sion éven­tuelle de l’entre­prise, quelle qu’en soit l’échéance, jusqu’aux contacts avec des acqué­reurs potentiels<a class="ref" href="#source-25" data-loc="10.I"><span class="sr-only">Source </span>25<span class="ref-loc">, 10.I</span></a>. L’examen stra­té­gique dépasse cette seule cir­cons­tance : quelle acti­vité le groupe veut-il conti­nuer à déve­lop­per, avec quel avan­tage et quels moyens ?</p>
-<p class="tc">Dans le Golfe, un cabi­net saou­dien constate, chez les familles qu’il accom­pagne, que l’on confronte peu le por­te­feuille aux objec­tifs de la famille et que l’on évite jusqu’à la dis­cus­sion d’un par­te­naire, d’une cota­tion ou d’une vente<a class="ref" href="#source-5" data-loc="p. 5"><span class="sr-only">Source </span>5<span class="ref-loc">, p. 5</span></a>.</p>
+<p class="tc">Dans le Golfe, le cabi­net The Business Family House constate, chez les familles qu’il accom­pagne, que l’on confronte peu le por­te­feuille aux objec­tifs de la famille et que l’on évite jusqu’à la dis­cus­sion d’un par­te­naire, d’une cota­tion ou d’une vente<a class="ref" href="#source-5" data-loc="p. 5"><span class="sr-only">Source </span>5<span class="ref-loc">, p. 5</span></a>.</p>
 <p class="tc">Les trois lec­tures peuvent conduire à vendre, à ouvrir le capi­tal ou à conser­ver. L’exi­gence est que la déten­tion elle-même puisse être exa­mi­née, faute de quoi une acti­vité jamais dis­cu­tée conti­nue de rece­voir des res­sources sans être com­pa­rée aux alternatives.</p>
 <h3 id="article-3-l-intervention-personnelle-dans-un-cadre-qui-tient">L’intervention personnelle, dans un cadre qui tient</h3>
 <p class="tc">Il reste des moments où le fon­da­teur est irrem­pla­çable dans la négo­cia­tion : une rela­tion ancienne, une confiance per­son­nelle, une connais­sance déci­sive ou un enga­ge­ment patri­mo­nial que lui seul peut envi­sa­ger. Le groupe doit savoir mobi­li­ser cet avantage.</p>
@@ -735,15 +971,28 @@ a.ref-liste:hover{text-decoration:underline}
 <p class="tc">Les risques évi­tables naissent notam­ment de défaillances opé­ra­tion­nelles ou de com­por­te­ments inap­pro­priés ; leur réduc­tion repose sur la pré­ven­tion, les règles et les contrôles. Les risques de stra­té­gie sont accep­tés dans la recherche d’un résul­tat : on en exa­mine les hypo­thèses, on réduit leur pro­ba­bi­lité et on contient leurs consé­quences. Les risques externes échappent à l’influence de l’entre­prise ; leur trai­te­ment porte notam­ment sur sa capa­cité à en absor­ber les effets.</p>
 <p class="tc">Le nom d’un sujet ne suffit pas à choi­sir une réponse : le risque cyber peut mêler défaut de contrôle, choix d’expo­si­tion et per­tur­ba­tion exté­rieure. Une car­to­gra­phie utile permet donc de com­prendre ces méca­nismes et leurs inter­ac­tions. Les règles ne rem­placent pas l’examen des risques stra­té­giques ou des scé­na­rios externes ; elles peuvent contri­buer aux mesures qui en résultent.</p>
 <p class="tc">Nous pro­po­sons une lec­ture trans­ver­sale des vul­né­ra­bi­li­tés d’action­na­riat et de conti­nuité, qui tra­versent ces caté­go­ries. La concen­tra­tion du patri­moine, les blo­cages entre asso­ciés ou la dépen­dance à une per­sonne ne sont pas exclu­sifs aux entre­prises fami­liales, mais leurs liens avec la parenté, la trans­mis­sion et le nom de la famille leur donnent ici une confi­gu­ra­tion particulière.</p>
+<figure class="figure idee idee-traverse large" id="figure-5" aria-labelledby="figure-5-t">
+<figcaption><p class="figure-n"><span class="pc">Figure</span> 5</p>
+<p class="figure-t" id="figure-5-t">Les vulnérabilités d’actionnariat et de continuité traversent les trois catégories de risques</p></figcaption>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Catégorie de risques</th><th scope="col" role="columnheader">Origine</th><th scope="col" role="columnheader">Traitement</th></tr></thead><tbody role="rowgroup" class="cats">
+<tr role="row" class="cat"><th scope="row" role="rowheader">Risques évitables</th><td role="cell" class="o" data-label="Origine">Défaillances opérationnelles ou comportements inappropriés</td><td role="cell" class="t" data-label="Traitement">Prévention, règles et contrôles</td></tr>
+<tr role="row" class="cat"><th scope="row" role="rowheader">Risques de stratégie</th><td role="cell" class="o" data-label="Origine">Risques acceptés dans la recherche d’un résultat</td><td role="cell" class="t" data-label="Traitement">Examen des hypothèses, probabilité réduite, conséquences contenues</td></tr>
+<tr role="row" class="cat"><th scope="row" role="rowheader">Risques externes</th><td role="cell" class="o" data-label="Origine">Événements qui échappent à l’influence de l’entreprise</td><td role="cell" class="t" data-label="Traitement">Capacité à en absorber les effets</td></tr>
+</tbody><tbody role="rowgroup" class="trav">
+<tr role="row"><th scope="row" role="rowheader">Vulnérabilités d’actionnariat et de continuité</th><td role="cell" class="sous">Sept lignes, qui traversent ces catégories</td><td role="cell" class="lignes"><p class="bandes" aria-hidden="true"><span>Évitables</span> <span>De stratégie</span> <span>Externes</span> </p><ul><li><span class="it">Concentration du patrimoine<span class="sr-only"> ;</span></span></li><li><span class="it">imbrication financière du groupe et de la famille<span class="sr-only"> ;</span></span></li><li><span class="it">décisions d’actionnaires laissées implicites<span class="sr-only"> ;</span></span></li><li><span class="it">dépendance à une personne<span class="sr-only"> ;</span></span></li><li><span class="it">désaccord sans voie de résolution<span class="sr-only"> ;</span></span></li><li><span class="it">réputation familiale qui expose plusieurs activités<span class="sr-only"> ;</span></span></li><li><span class="it">relève sans mandat effectif</span></li></ul></td></tr>
+</tbody></table>
+<p class="figure-source">Source : Kaplan et Mikes<a class="ref" href="#source-9"><span class="sr-only">Source </span>9</a> pour les trois catégories ; les sept lignes sont une proposition d’Alides.</p>
+</figure>
 <h3 id="article-4-une-vulnerabilite-se-distingue-de-l-evenement-qui-la-revele">Une vulnérabilité se distingue de l’événement qui la révèle</h3>
-<p class="tc">L’empê­che­ment sou­dain du fon­da­teur est un évé­ne­ment ; l’impos­si­bi­lité de signer, de retrou­ver une infor­ma­tion ou de pour­suivre une rela­tion essen­tielle est une vul­né­ra­bi­lité qu’il peut révé­ler. Le groupe ne maî­trise pas la date de l’évé­ne­ment ; il peut en revanche orga­ni­ser des relais et pré­pa­rer l’exer­cice des pou­voirs néces­saires. Un cahier de l’APIA, asso­cia­tion fran­çaise d’admi­nis­tra­teurs indé­pen­dants, relève qu’aucun admi­nis­tra­teur ni membre de la famille n’ose abor­der froi­de­ment cet empê­che­ment, alors qu’il engage à la fois la conduite de l’entre­prise et le contrôle de son capital<a class="ref" href="#source-16" data-loc="p. 4"><span class="sr-only">Source </span>16<span class="ref-loc">, p. 4</span></a>.</p>
+<p class="tc">L’empê­che­ment sou­dain du fon­da­teur est un évé­ne­ment ; l’impos­si­bi­lité de signer, de retrou­ver une infor­ma­tion ou de pour­suivre une rela­tion essen­tielle est une vul­né­ra­bi­lité qu’il peut révé­ler. Le groupe ne maî­trise pas la date de l’évé­ne­ment ; il peut en revanche orga­ni­ser des relais et pré­pa­rer l’exer­cice des pou­voirs néces­saires. Un cahier de l’APIA, asso­cia­tion fran­çaise d’admi­nis­tra­teurs indé­pen­dants, relève qu’aucun admi­nis­tra­teur ni membre de la famille n’ose abor­der froi­de­ment cet empê­che­ment, alors qu’il engage à la fois la conduite de l’entre­prise et le contrôle de son capital<a class="ref" href="#source-16" data-loc="p. 4"><span class="sr-only">Source </span>16<span class="ref-loc">, p. 4</span></a>. En Arabie saou­dite, seules 2 des 19 familles d’affaires inter­ro­gées pour une étude de KPMG et du National Center for Family Business avaient un plan clair pour une suc­ces­sion impré­vue, rap­porte le cabi­net saou­dien The Business Family House<a class="ref" href="#source-5" data-loc="p. 4"><span class="sr-only">Source </span>5<span class="ref-loc">, p. 4</span></a>.</p>
 <p class="tc">De même, une forte concen­tra­tion patri­mo­niale peut résul­ter d’un choix expli­cite de conser­ver le contrôle, mais elle peut aussi avoir été héri­tée ou recon­duite sans examen récent. Son exis­tence ne dit pas encore si ses consé­quences sont connues et acceptées.</p>
 <p class="tc">Trois ques­tions se dis­tinguent donc : d’où vient l’expo­si­tion, dans quelle mesure elle est com­prise et quelle réponse le groupe peut lui appor­ter. Une vul­né­ra­bi­lité choi­sie peut être mal connue ; une expo­si­tion subie peut être pré­pa­rée avec rigueur. Et un enga­ge­ment ancien ne devient pas un risque accepté par le seul fait que per­sonne ne l’a remis en discussion.</p>
-<p class="tc">La mul­ti­pli­ca­tion des pro­prié­taires en donne un exemple : là où le droit suc­ces­so­ral attri­bue à chaque héri­tier une part défi­nie, comme le rap­pelle un livre blanc saou­dien pour le Golfe, leur nombre aug­mente à chaque génération<a class="ref" href="#source-5" data-loc="p. 6"><span class="sr-only">Source </span>5<span class="ref-loc">, p. 6</span></a>. Nul ne l’a choisi ; rien n’inter­dit de s’y préparer.</p>
+<p class="tc">La mul­ti­pli­ca­tion des pro­prié­taires en donne un exemple : là où le droit suc­ces­so­ral attri­bue à chaque héri­tier une part défi­nie, comme le rap­pelle le livre blanc de The Business Family House pour le Golfe, leur nombre aug­mente à chaque génération<a class="ref" href="#source-5" data-loc="p. 6"><span class="sr-only">Source </span>5<span class="ref-loc">, p. 6</span></a>. Nul ne l’a choisi ; rien n’inter­dit de s’y préparer.</p>
 <p class="tc">Cette dis­tinc­tion permet d’abor­der le sujet sans attri­buer d’emblée une faute à celui dont dépend le groupe. L’examen porte alors sur ce qui ren­drait une situa­tion dif­fi­cile à maî­tri­ser et sur les déci­sions encore possibles.</p>
 <h3 id="article-4-sept-lignes-font-apparaitre-les-decisions-a-prendre">Sept lignes font apparaître les décisions à prendre</h3>
 <p class="tc">Nous rete­nons sept lignes pour conduire cet examen. Elles se recouvrent et peuvent se ren­for­cer ; leur uti­lité se juge aux ques­tions qu’elles per­mettent de poser et aux déci­sions qu’elles font apparaître.</p>
-<figure class="tableau c3 large" id="tableau-2"><table>
+<figure class="tableau c3 large" id="tableau-1"><table>
 <caption class="sr-only">Sept lignes font apparaître les décisions à prendre</caption>
 <thead><tr><th scope="col">Vulnérabilité</th><th scope="col">Signal à examiner</th><th scope="col">Décision à préparer</th></tr></thead><tbody>
 <tr><th scope="row">Concentration du patrimoine</th><td data-label="Signal à examiner">Un même choc fragiliserait l’entreprise et la liquidité de ses propriétaires.</td><td data-label="Décision à préparer">Expliciter l’exposition acceptée, les réserves nécessaires et les conditions de réexamen.</td></tr>
@@ -754,7 +1003,7 @@ a.ref-liste:hover{text-decoration:underline}
 <tr><th scope="row">Réputation familiale qui expose plusieurs activités</th><td data-label="Signal à examiner">Un incident concernant un membre ou une activité peut atteindre tout le groupe.</td><td data-label="Décision à préparer">Clarifier les responsabilités et préparer la réponse à un incident.</td></tr>
 <tr><th scope="row">Relève sans mandat effectif</th><td data-label="Signal à examiner">Un successeur est annoncé, mais ses pouvoirs et ses responsabilités restent indéterminés, ou sont écrits sans être reconnus.</td><td data-label="Décision à préparer">Distinguer la transmission de la propriété, celle des fonctions et des pouvoirs, celle des conditions d’exercice de l’autorité, puis préparer chacune.</td></tr>
 </tbody></table></figure>
-<p class="tc">Cette grille ne dis­tri­bue pas les pou­voirs : pour chaque déci­sion, l’ins­tance com­pé­tente reste à iden­ti­fier selon le cadre du groupe. Elle ne dis­pense pas non plus d’exa­mi­ner les liens entre les lignes : une concen­tra­tion élevée devient plus dif­fi­cile à sup­por­ter si les asso­ciés n’ont aucune voie de liqui­dité et si leur désac­cord bloque les décisions.</p>
+<p class="tc">Cette grille ne dis­tri­bue pas les pou­voirs : pour chaque déci­sion, l’ins­tance com­pé­tente reste à iden­ti­fier selon le cadre du groupe. Elle ne dis­pense pas non plus d’exa­mi­ner les liens entre les lignes : une concen­tra­tion élevée devient plus dif­fi­cile à sup­por­ter si les asso­ciés n’ont aucune voie de liqui­dité et si leur désac­cord bloque les déci­sions. Parmi les répon­dants à l’auto­diag­nos­tic du cabi­net Family &amp; Co, 66 % tiennent d’ailleurs la cir­cu­la­tion du capi­tal entre action­naires ou entre branches pour un sujet sensible<a class="ref" href="#source-6" data-loc="p. 13"><span class="sr-only">Source </span>6<span class="ref-loc">, p. 13</span></a>.</p>
 <div class="cas" role="note" aria-label="Le cas fictif"><p class="cas-label"><span class="cas-nom">Le cas</span> <span class="cas-moment">avant la décision</span></p>
 <p class="tc">Reprenons le cas fictif qui tra­verse le dos­sier. Le fon­da­teur, qui dirige son groupe, en détient la majo­rité et en pré­side le conseil, envi­sage d’acqué­rir son prin­ci­pal concur­rent pour un prix repré­sen­tant une part impor­tante des fonds propres du groupe. L’opé­ra­tion peut être jus­ti­fiée indus­triel­le­ment et modi­fier plu­sieurs vul­né­ra­bi­li­tés à la fois.</p></div>
 <p class="tc">Elle aug­mente l’expo­si­tion au métier et au pays concer­nés. Si le fon­da­teur donne une cau­tion per­son­nelle, il s’engage cette fois à titre privé : une partie du risque se trans­met à son patri­moine. Cette garan­tie peut être déli­bé­rée et docu­men­tée ; l’examen en pré­cise l’éten­due, les condi­tions et les effets, plutôt que de l’assi­mi­ler à une confu­sion des ressources.</p>
@@ -765,8 +1014,22 @@ a.ref-liste:hover{text-decoration:underline}
 <p class="tc">Les action­naires répondent des choix de déten­tion, de leurs objec­tifs patri­mo­niaux et des enga­ge­ments qui relèvent de leurs droits. Il leur revient d’expli­ci­ter les attentes dont dépen­dront les déci­sions de l’entre­prise et d’orga­ni­ser les arbi­trages entre eux.</p>
 <p class="tc">Le conseil exa­mine les consé­quences pour la stra­té­gie, le finan­ce­ment et la conti­nuité de l’entre­prise. Il doit pou­voir deman­der qu’une vul­né­ra­bi­lité soit ins­truite, appré­cier les mesures prises et suivre ce qui reste exposé. Son examen n’emporte pour autant aucun droit géné­ral d’inter­ven­tion dans les affaires pri­vées de la famille.</p>
 <p class="tc">La direc­tion pré­pare les infor­ma­tions utiles, signale les dépen­dances et conduit les mesures rele­vant de son mandat. Elle ne peut en revanche être tenue res­pon­sable de la réso­lu­tion d’un désac­cord entre pro­prié­taires qu’elle n’a pas le pou­voir de trancher.</p>
+<p class="tc">Les entre­prises fami­liales les plus per­for­mantes étu­diées par McKinsey en 2023 se sont dotées de ces ins­tances plus sou­vent que les autres : plus de 90 % déclarent un conseil d’admi­nis­tra­tion effec­tif et indé­pen­dant, contre 72 % ; 85 % un forum régu­lier où se traitent les sujets com­muns à la famille et à l’entre­prise, contre 66 %<a class="ref" href="#source-2" data-loc="p. 14"><span class="sr-only">Source </span>2<span class="ref-loc">, p. 14</span></a>.</p>
 <p class="tc">L’infor­ma­tion par­ta­gée doit être suf­fi­sante pour cet examen et adap­tée à sa fina­lité. Com­prendre une pres­sion pos­sible sur les dis­tri­bu­tions ne sup­pose pas de com­mu­ni­quer à tous les admi­nis­tra­teurs l’ensemble des comptes privés de chaque asso­cié ; cela exige que les consé­quences per­ti­nentes soient connues de ceux qui devront décider.</p>
 <p class="tc">Un sujet sen­sible ne devient pas de lui-même une déci­sion suivie. Dans l’enquête 2026 de J.P. Morgan auprès de 333 family offices, trois risques sont cités chacun par 33 % des répon­dants parmi ceux qui pèsent sur la conti­nuité et l’effi­ca­cité de leur struc­ture : le conflit fami­lial ou le désa­li­gne­ment de stra­té­gie et de valeurs ; l’absence de plan de suc­ces­sion des déci­deurs ; la dépen­dance exces­sive à des per­sonnes ou à des prestataires<a class="ref" href="#source-8" data-loc="p. 34"><span class="sr-only">Source </span>8<span class="ref-loc">, p. 34</span></a>. Ces résul­tats portent sur les family offices ; ils ne mesurent pas la fré­quence de ces vul­né­ra­bi­li­tés dans les groupes industriels.</p>
+<figure class="figure liste" id="figure-6" aria-labelledby="figure-6-t">
+<figcaption><p class="figure-n"><span class="pc">Figure</span> 6</p>
+<p class="figure-t" id="figure-6-t">Trois des cinq risques les plus cités par les family offices tiennent à la famille, à la succession et aux dépendances</p></figcaption>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Risque pour la continuité et l’efficacité du family office</th><th scope="col" role="columnheader">Part des répondants qui le classent parmi leurs trois premiers risques</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><th scope="row" role="rowheader">Perturbation des marchés financiers affectant les objectifs de long terme</th><td role="cell"><span class="barre piste" aria-hidden="true"><span style="width:46%"></span></span><span class="val">46 %</span></td></tr>
+<tr role="row"><th scope="row" role="rowheader">Complexité réglementaire, fiscale et de conformité</th><td role="cell"><span class="barre piste" aria-hidden="true"><span style="width:38%"></span></span><span class="val">38 %</span></td></tr>
+<tr role="row" class="fort"><th scope="row" role="rowheader">Dépendance excessive à des personnes ou à des prestataires</th><td role="cell"><span class="barre piste" aria-hidden="true"><span style="width:33%"></span></span><span class="val">33 %</span></td></tr>
+<tr role="row" class="fort"><th scope="row" role="rowheader">Conflit familial ou désalignement de stratégie et de valeurs</th><td role="cell"><span class="barre piste" aria-hidden="true"><span style="width:33%"></span></span><span class="val">33 %</span></td></tr>
+<tr role="row" class="fort"><th scope="row" role="rowheader">Absence de plan de succession des décideurs</th><td role="cell"><span class="barre piste" aria-hidden="true"><span style="width:33%"></span></span><span class="val">33 %</span></td></tr>
+</tbody></table>
+<p class="figure-source">Source : J.P. Morgan Private Bank, 2026<a class="ref" href="#source-8" data-loc="p. 34"><span class="sr-only">Source </span>8<span class="ref-loc">, p. 34</span></a>.</p>
+</figure>
 <p class="tc">Ils rap­pellent néan­moins la place que ces sujets peuvent prendre dans une orga­ni­sa­tion patri­mo­niale. Les abor­der reste dif­fi­cile : nommer une dépen­dance, un désac­cord ou une relève sans pou­voir revient sou­vent à parler d’une per­sonne et de sa place.</p>
 <p class="tc">Décrire d’abord le rôle, en reti­rant le nom de son titu­laire, aide à ouvrir la dis­cus­sion ; Alides l’a pro­posé en 2026<a class="ref" href="#source-17" data-loc="art. 1"><span class="sr-only">Source </span>17<span class="ref-loc">, art. 1</span></a>. Mais l’examen doit ensuite reve­nir aux per­sonnes et aux pou­voirs réels. Dans notre acqui­si­tion, une épreuve suffit à rendre la ques­tion tan­gible : si le fon­da­teur devient indis­po­nible le len­de­main de la signa­ture, qui peut pour­suivre l’inté­gra­tion, exer­cer les pou­voirs néces­saires et reprendre les rela­tions déci­sives ? Quelles infor­ma­tions lui seraient immé­dia­te­ment accessibles ?</p>
 <p class="tc">Pour chaque vul­né­ra­bi­lité, nous pro­po­sons de conser­ver un scé­na­rio, ses consé­quences, la déci­sion qu’il appelle, l’ins­tance qui doit la prendre et une échéance de suivi. Si une mesure reste dif­fé­rée, le groupe doit savoir ce qui demeure exposé et ce qui déclen­chera un nouvel examen.</p>
@@ -779,10 +1042,21 @@ a.ref-liste:hover{text-decoration:underline}
 <div class="corps">
 <h3 id="article-5-les-etudes-mesurent-un-recul-moyen-non-une-regle">Les études mesurent un recul moyen, non une règle</h3>
 <p class="tc lettrine">L’étude de McKinsey, publiée en février 2026, com­prend une ana­lyse rétros­pec­tive de 200 entre­prises fami­liales cotées dans 40 pays, ayant changé de diri­geant entre 2000 et 2020. Le ren­de­ment total pour l’action­naire recule en moyenne de 5,7 points dans les cinq années sui­vant la tran­si­tion, par rap­port aux cinq précédentes<a class="ref" href="#source-3" data-loc="p. 4"><span class="sr-only">Source </span>3<span class="ref-loc">, p. 4</span></a>. Un peu plus d’un tiers de ces entre­prises font mieux après la tran­si­tion qu’avant<a class="ref" href="#source-3" data-loc="p. 5"><span class="sr-only">Source </span>3<span class="ref-loc">, p. 5</span></a>. Le recul moyen n’est donc pas une règle.</p>
-<p class="tc">Cette com­pa­rai­son ne sépare pas l’effet du chan­ge­ment de diri­geant de celui du contexte. Un ren­de­ment infé­rieur au pré­cé­dent peut d’ailleurs rester posi­tif. Et une mesure bour­sière sur ces entre­prises ne donne pas une pro­ba­bi­lité d’échec pour un groupe fami­lial maro­cain. Les sources mobi­li­sées ici ne four­nissent pas de mesure com­pa­rable pour le Maroc.</p>
+<p class="tc">L’étude dis­tingue aussi les suc­ces­seurs. Les tran­si­tions vers un diri­geant exté­rieur à la famille créent plus sou­vent de la valeur pour l’action­naire : 39 % d’entre elles, contre 29 % des tran­si­tions vers un membre de la famille<a class="ref" href="#source-3" data-loc="p. 5"><span class="sr-only">Source </span>3<span class="ref-loc">, p. 5</span></a>. En revanche, lorsqu’une trans­mis­sion fami­liale en crée, le gain est plus élevé : 23 points de ren­de­ment total en moyenne, contre 14 pour un diri­geant extérieur<a class="ref" href="#source-3" data-loc="p. 6"><span class="sr-only">Source </span>3<span class="ref-loc">, p. 6</span></a>. McKinsey en conclut que confier la direc­tion à un membre de la famille est un pari à fort enjeu.</p>
+<figure class="figure barres" id="figure-7" aria-labelledby="figure-7-t" style="--val:5.4rem">
+<figcaption><p class="figure-n"><span class="pc">Figure</span> 7</p>
+<p class="figure-t" id="figure-7-t">La transmission à un membre de la famille réussit moins souvent, mais elle rapporte davantage quand elle réussit</p></figcaption>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Mesure</th><th scope="col" role="columnheader">Membre de la famille</th><th scope="col" role="columnheader">Dirigeant extérieur à la famille</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><th scope="row" role="rowheader">Part des transitions qui créent de la valeur</th><td role="cell" class="s1" data-label="Membre de la famille"><span class="barre piste" aria-hidden="true"><span style="width:29%"></span></span><span class="val">29 %</span></td><td role="cell" class="s2" data-label="Dirigeant extérieur à la famille"><span class="barre piste" aria-hidden="true"><span style="width:39%"></span></span><span class="val">39 %</span></td></tr>
+<tr role="row"><th scope="row" role="rowheader">Gain moyen de rendement total, quand elles en créent</th><td role="cell" class="s1" data-label="Membre de la famille"><span class="barre" aria-hidden="true"><span style="width:92%"></span></span><span class="val">23 points</span></td><td role="cell" class="s2" data-label="Dirigeant extérieur à la famille"><span class="barre" aria-hidden="true"><span style="width:56%"></span></span><span class="val">14 points</span></td></tr>
+</tbody></table>
+<p class="figure-source">Source : McKinsey &amp; Company, 2026<a class="ref" href="#source-3" data-loc="p. 5 et 6"><span class="sr-only">Source </span>3<span class="ref-loc">, p. 5 et 6</span></a>.</p>
+</figure>
+<p class="tc">Ces com­pa­rai­sons ne séparent pas l’effet du chan­ge­ment de diri­geant de celui du contexte. Un ren­de­ment infé­rieur au pré­cé­dent peut d’ailleurs rester posi­tif. Et une mesure bour­sière sur ces entre­prises ne donne pas une pro­ba­bi­lité d’échec pour un groupe fami­lial maro­cain. Les sources mobi­li­sées ici ne four­nissent pas de mesure com­pa­rable pour le Maroc.</p>
 <p class="tc">McKinsey décrit par ailleurs un par­cours global de suc­ces­sion pou­vant s’étendre sur huit à quinze ans<a class="ref" href="#source-3" data-loc="p. 20"><span class="sr-only">Source </span>3<span class="ref-loc">, p. 20</span></a>. Cet hori­zon rap­pelle que l’iden­ti­fi­ca­tion des can­di­dats, leur pré­pa­ra­tion et la tran­si­tion s’ins­crivent dans la durée ; il ne consti­tue pas un calen­drier obli­ga­toire pour chaque groupe.</p>
 <h3 id="article-5-recevoir-les-pouvoirs-ne-suffit-pas-a-les-exercer">Recevoir les pouvoirs ne suffit pas à les exercer</h3>
-<p class="tc">Un suc­ces­seur peut rece­voir le titre et les pou­voirs sans dis­po­ser des infor­ma­tions, des rela­tions et de la recon­nais­sance néces­saires pour les exer­cer. Une déci­sion impor­tante conti­nue de remon­ter au fon­da­teur, parce que lui seul connaît la pro­messe faite à un par­te­naire ; une équipe attend encore son avis. Le nou­veau diri­geant découvre alors ce qui reste atta­ché à celui qu’il remplace.</p>
+<p class="tc">Un suc­ces­seur peut rece­voir le titre et les pou­voirs sans dis­po­ser des infor­ma­tions, des rela­tions et de la recon­nais­sance néces­saires pour les exer­cer. Une déci­sion impor­tante conti­nue de remon­ter au fon­da­teur, parce que lui seul connaît la pro­messe faite à un par­te­naire ; une équipe attend encore son avis. Le nou­veau diri­geant découvre alors ce qui reste atta­ché à celui qu’il rem­place. Rogers et Blenko rap­portent le cas d’un grand dis­tri­bu­teur bri­tan­nique dont l’équipe de direc­tion s’en remet­tait au fon­da­teur pour toute déci­sion cri­tique : quand son suc­ces­seur a voulu déci­der par consen­sus, elle n’a plus su ce qu’on atten­dait d’elle, et nombre de déci­sions se sont enlisées<a class="ref" href="#source-10"><span class="sr-only">Source </span>10</a>.</p>
 <p class="tc">La suc­ces­sion révèle ainsi la manière dont le groupe déci­dait avant elle. Ce qui repo­sait sur des res­pon­sa­bi­li­tés expli­cites, des infor­ma­tions acces­sibles et des échanges orga­ni­sés peut être repris ; ce qui demeu­rait per­son­nel demande encore un tra­vail de transmission.</p>
 <p class="position">Alides défend une exigence : le successeur doit pouvoir comprendre les décisions héritées et exercer l’autorité nécessaire pour les réexaminer dans son mandat.</p>
 <p class="tc">La mémoire des choix du fon­da­teur lui donne des élé­ments pour juger. Elle doit aussi lui per­mettre d’iden­ti­fier les hypo­thèses deve­nues fra­giles et les déci­sions qu’il faudra désor­mais prendre autrement.</p>
@@ -790,12 +1064,23 @@ a.ref-liste:hover{text-decoration:underline}
 <p class="tc"><strong>La propriété.</strong> Les actes peuvent faire émer­ger plu­sieurs pro­prié­taires là où le capi­tal était aupa­ra­vant plus concen­tré. Ces action­naires doivent apprendre à déci­der ensemble : expri­mer leurs attentes, com­prendre les pro­po­si­tions, arbi­trer entre dis­tri­bu­tion et réinves­tis­se­ment, et exer­cer leurs droits. La pro­priété se trans­met ; la capa­cité à agir en action­naire se construit<a class="ref" href="#source-17" data-loc="éditorial"><span class="sr-only">Source </span>17<span class="ref-loc">, éditorial</span></a>. Or un diri­geant exté­rieur à la famille peut prendre ses fonc­tions alors que cette pré­pa­ra­tion reste à faire.</p>
 <p class="tc"><strong>Les fonctions et les pouvoirs.</strong> La direc­tion géné­rale, la pré­si­dence du conseil et les autres res­pon­sa­bi­li­tés se confient par des nomi­na­tions et des man­dats défi­nis. Leur pré­pa­ra­tion demande de pré­ci­ser les déci­sions réser­vées, les délé­ga­tions et les rela­tions entre ins­tances. Rien n’impose de repro­duire chez le suc­ces­seur le cumul de fonc­tions du fon­da­teur : la confi­gu­ra­tion rete­nue doit servir les besoins futurs du groupe.</p>
 <p class="tc"><strong>Les conditions d’exercice de l’autorité.</strong> Les actes attri­buent des droits et des pou­voirs, mais ils ne garan­tissent ni l’accès aux connais­sances ni la recon­nais­sance néces­saire pour les exer­cer. Encore faut-il que les équipes sachent qui décide, que les par­te­naires connaissent leurs nou­veaux inter­lo­cu­teurs et que les enga­ge­ments soient retrou­vés et com­pris. Un mandat peut être écrit et rester contesté dans les faits<a class="ref" href="#source-19" data-loc="art. 5"><span class="sr-only">Source </span>19<span class="ref-loc">, art. 5</span></a>.</p>
+<figure class="figure idee idee-trans large" id="figure-8" aria-labelledby="figure-8-t">
+<figcaption><p class="figure-n"><span class="pc">Figure</span> 8</p>
+<p class="figure-t" id="figure-8-t">Les actes transmettent la propriété et les fonctions ; la capacité de les exercer se construit</p></figcaption>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Transmission</th><th scope="col" role="columnheader">Ce que les actes attribuent</th><th scope="col" role="columnheader">Ce qui reste à préparer</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><th scope="row" role="rowheader">La propriété</th><td role="cell" class="acte" data-label="Ce que les actes attribuent"><span class="c">Le capital, parfois à plusieurs propriétaires là où il était concentré</span></td><td role="cell" class="constr" data-label="Ce qui reste à préparer"><span class="c">La capacité à agir en actionnaire : exprimer ses attentes, arbitrer entre distribution et réinvestissement, exercer ses droits</span></td></tr>
+<tr role="row"><th scope="row" role="rowheader">Les fonctions et les pouvoirs</th><td role="cell" class="acte" data-label="Ce que les actes attribuent"><span class="c">La direction générale, la présidence du conseil et les autres responsabilités, par des nominations et des mandats définis</span></td><td role="cell" class="constr" data-label="Ce qui reste à préparer"><span class="c">Les décisions réservées, les délégations et les relations entre instances</span></td></tr>
+<tr role="row"><th scope="row" role="rowheader">Les conditions d’exercice de l’autorité</th><td role="cell" class="acte" data-label="Ce que les actes attribuent"><span class="c">Des droits et des pouvoirs, sans garantie d’accès aux connaissances ni de reconnaissance</span></td><td role="cell" class="constr" data-label="Ce qui reste à préparer"><span class="c">Des équipes qui savent qui décide, des partenaires qui connaissent leurs nouveaux interlocuteurs, des engagements retrouvés et compris</span></td></tr>
+</tbody></table>
+<p class="figure-source">Note : ces trois transmissions n’ont à intervenir ni le même jour ni au bénéfice des mêmes personnes.</p>
+</figure>
 <p class="tc">Ces trois pré­pa­ra­tions se rejoignent dans les déci­sions impor­tantes. Lorsque les lec­tures de l’entre­prise, des action­naires et du conseil ont été confiées à des per­sonnes iden­ti­fiées, le suc­ces­seur trouve des inter­lo­cu­teurs capables de les porter. Lorsque l’arbi­trage a conservé ses rai­sons et ses objec­tions, il dis­pose d’une mémoire qu’il peut examiner.</p>
 <p class="tc">Il reçoit éga­le­ment une équipe : sa capa­cité à diri­ger dépend des com­pé­tences qui l’entourent, des res­pon­sa­bi­li­tés que chacun peut tenir et des relais à ren­for­cer. La trans­mis­sion pré­pare donc ce col­lec­tif, puis permet au nou­veau diri­geant de le faire évoluer.</p>
-<p class="tc">Reste le choix lui-même. Parce qu’il dirige, détient la majo­rité et pré­side le conseil, le fon­da­teur choi­sit son suc­ces­seur à trois titres à la fois. Cette déci­sion appelle selon nous, plus que toute autre, la confron­ta­tion des trois lec­tures. Au Maroc, le code de gou­ver­nance de 2008 recom­man­dait de faire d’un conseil d’admi­nis­tra­tion bien com­posé l’arbitre des déci­sions de succession<a class="ref" href="#source-1" data-loc="p. 15"><span class="sr-only">Source </span>1<span class="ref-loc">, p. 15</span></a> ; sa mise à jour de 2025, des­ti­née aux petites et moyennes entre­prises, demande un plan de relève pour le chef d’entre­prise lui-même et, dans l’entre­prise fami­liale, un choix fait selon les moda­li­tés d’une charte de gouvernance<a class="ref" href="#source-25" data-loc="4.D et 4.E"><span class="sr-only">Source </span>25<span class="ref-loc">, 4.D et 4.E</span></a>.</p>
+<p class="tc">Reste le choix lui-même. Parce qu’il dirige, détient la majo­rité et pré­side le conseil, le fon­da­teur choi­sit son suc­ces­seur à trois titres à la fois. Cette déci­sion appelle selon nous, plus que toute autre, la confron­ta­tion des trois lec­tures. Un pro­ces­sus struc­turé et équi­table a aussi un effet sur la géné­ra­tion sui­vante, relève McKinsey : il lui signi­fie que diri­ger l’entre­prise fami­liale est un pri­vi­lège, non un droit<a class="ref" href="#source-3" data-loc="p. 8"><span class="sr-only">Source </span>3<span class="ref-loc">, p. 8</span></a>. Au Maroc, le code de gou­ver­nance de 2008 recom­man­dait de faire d’un conseil d’admi­nis­tra­tion bien com­posé l’arbitre des déci­sions de succession<a class="ref" href="#source-1" data-loc="p. 15"><span class="sr-only">Source </span>1<span class="ref-loc">, p. 15</span></a> ; sa mise à jour de 2025, des­ti­née aux petites et moyennes entre­prises, demande un plan de relève pour le chef d’entre­prise lui-même et, dans l’entre­prise fami­liale, un choix fait selon les moda­li­tés d’une charte de gouvernance<a class="ref" href="#source-25" data-loc="4.D et 4.E"><span class="sr-only">Source </span>25<span class="ref-loc">, 4.D et 4.E</span></a>.</p>
 <h3 id="article-5-le-fondateur-reste-a-un-titre-dit">Le fondateur reste à un titre dit</h3>
 <p class="tc">Dans l’étude 2026 de Bank of America, 84 % des répon­dants amé­ri­cains ayant un suc­ces­seur poten­tiel en vue anti­cipent une impli­ca­tion encore forte du res­pon­sable fami­lial actuel après la transition<a class="ref" href="#source-7" data-loc="p. 24"><span class="sr-only">Source </span>7<span class="ref-loc">, p. 24</span></a>. Ce résul­tat porte sur des family offices, mais il éclaire une ques­tion qui concerne aussi les entre­prises : à quel titre le pré­dé­ces­seur continuera-t-il d’intervenir ?</p>
-<p class="tc">Des entre­prises fami­liales y ont répondu : dans celles que McKinsey a inter­ro­gées pour son étude de 2026 sur la suc­ces­sion des diri­geants, ceux qui restent à un autre titre prennent soin de déli­mi­ter leur nou­veau rôle ; cer­tains vont jusqu’à dépla­cer leur bureau. Contourner les ins­tances n’y est une option pour aucun membre de la famille<a class="ref" href="#source-3" data-loc="p. 12-13"><span class="sr-only">Source </span>3<span class="ref-loc">, p. 12-13</span></a>.</p>
+<p class="tc">Des entre­prises fami­liales y ont répondu : dans celles que McKinsey a inter­ro­gées pour son étude de 2026 sur la suc­ces­sion des diri­geants, ceux qui restent à un autre titre prennent soin de déli­mi­ter leur nou­veau rôle ; cer­tains vont jusqu’à dépla­cer leur bureau. Contourner les ins­tances n’y est une option pour aucun membre de la famille<a class="ref" href="#source-3" data-loc="p. 12-13"><span class="sr-only">Source </span>3<span class="ref-loc">, p. 12-13</span></a>. Le fon­da­teur d’un groupe asia­tique de biens de consom­ma­tion, resté pré­sident du conseil après avoir trans­mis la direc­tion géné­rale, s’en tient à une règle : s’infor­mer de tout, n’inter­ve­nir sur rien<a class="ref" href="#source-3" data-loc="p. 12"><span class="sr-only">Source </span>3<span class="ref-loc">, p. 12</span></a>.</p>
 <p class="tc">Nous sou­te­nons que chaque fonc­tion conser­vée doit être expli­cite, avec ses pré­ro­ga­tives, ses limites et ses moda­li­tés de réexa­men. Si le fon­da­teur reste action­naire, il exerce les droits cor­res­pon­dants. S’il demeure pré­sident du conseil, il rem­plit cette fonc­tion dans le cadre col­lé­gial du conseil. S’il prend un rôle de conseiller auprès du diri­geant, le péri­mètre de cette contri­bu­tion doit être com­pris de tous.</p>
 <p class="tc">Il conserve les pou­voirs des titres qu’il garde ; il cesse d’exer­cer ceux qu’il a transmis.</p>
 <p class="tc">Cette règle se véri­fie dans les gestes ordi­naires. Un col­la­bo­ra­teur vient sol­li­ci­ter son accord sur une déci­sion rele­vant du nou­veau diri­geant ; un par­te­naire lui demande de modi­fier une condi­tion com­mer­ciale. Le fon­da­teur peut appor­ter une infor­ma­tion, for­mu­ler un avis ou deman­der un examen dans l’ins­tance com­pé­tente. Mais il ren­voie vers le titu­laire du mandat lorsque la déci­sion lui appartient.</p>
@@ -831,7 +1116,7 @@ a.ref-liste:hover{text-decoration:underline}
 <p class="tc"><strong>À quoi elle sert.</strong> Conser­ver les rai­sons d’une déci­sion majeure, ses hypo­thèses déter­mi­nantes et les objec­tions non rete­nues, afin de pou­voir la réexa­mi­ner à partir des résul­tats et des faits nou­veaux. Elle concerne notam­ment les déci­sions qui engagent dura­ble­ment le capi­tal, les capa­ci­tés du groupe ou sa direction.</p>
 <p class="tc"><strong>Qui la prépare.</strong> Un rédac­teur iden­ti­fié, par exemple le secré­taire du conseil ou le direc­teur finan­cier, avec les per­sonnes ayant porté les trois lec­tures. L’ins­tance qui décide arrête l’arbi­trage. La fiche est rat­ta­chée à la déci­sion for­melle cor­res­pon­dante et en indique la référence.</p>
 <p class="tc"><strong>Ce qu’elle produit.</strong> Une syn­thèse brève, idéa­le­ment une page, et des res­pon­sa­bi­li­tés de mise en œuvre et de suivi. Elle dis­tingue les hypo­thèses rete­nues, les risques accep­tés et les condi­tions posées à l’engagement.</p>
-<figure class="tableau c2" id="tableau-3"><table>
+<figure class="tableau c2" id="tableau-2"><table>
 <caption class="sr-only">1. La fiche d’arbitrage</caption>
 <thead><tr><th scope="col">Rubrique</th><th scope="col">Ce qui s’y écrit</th></tr></thead><tbody>
 <tr><th scope="row">Décision et portée</th><td>Ce qui est décidé, le périmètre de l’engagement et les questions encore ouvertes.</td></tr>
@@ -845,6 +1130,24 @@ a.ref-liste:hover{text-decoration:underline}
 <tr><th scope="row">Revue</th><td>La date prévue, les événements qui imposeraient un examen anticipé, l’instance compétente et le responsable du rapport.</td></tr>
 </tbody></table></figure>
 <p class="tc"><strong>Comment l’utiliser.</strong> La revue confronte les résul­tats au plan, aux hypo­thèses de départ et aux objec­tions conser­vées. Le res­pon­sable du suivi pré­pare les faits ; le por­teur d’une objec­tion est entendu lors de leur examen. Un évé­ne­ment déclen­cheur appelle une revue sans attendre la date prévue. Les nou­velles déci­sions et leurs rai­sons sont ajou­tées à la fiche.</p>
+<figure class="exemple" id="exemple-1" aria-labelledby="exemple-1-t">
+<figcaption><p class="figure-n"><span class="pc">Exemple</span></p>
+<p class="figure-t" id="exemple-1-t">La fiche d’arbitrage de l’acquisition, au jour de la décision</p></figcaption>
+<figure class="tableau c2" id="tableau-3"><table>
+<caption class="sr-only">1. La fiche d’arbitrage — exemple</caption>
+<thead><tr><th scope="col">Rubrique</th><th scope="col">Ce que la fiche conserve</th></tr></thead><tbody>
+<tr><th scope="row">Décision et portée</th><td>Acquérir le principal concurrent du groupe, dans le pays voisin, pour un prix qui représente une part importante des fonds propres. Une partie du prix dépend du maintien du dirigeant de la société acquise.</td></tr>
+<tr><th scope="row">Instance et pouvoirs</th><td>Le conseil approuve l’opération. Le fondateur le préside ; il dirige aussi le groupe et en détient la majorité.</td></tr>
+<tr><th scope="row">Lectures confrontées</th><td>Lecture de l’entreprise, portée par le directeur des opérations : acheter l’ensemble ou seulement le réseau de distribution ; qui dirigera les activités réunies dans dix-huit mois. Lecture des actionnaires, portée par le directeur financier : faire entrer un partenaire minoritaire pour limiter l’engagement de la famille. Lecture du conseil, portée par un administrateur indépendant : la capacité du groupe à remplacer le dirigeant de la société acquise sans compromettre l’intégration.</td></tr>
+<tr><th scope="row">Arbitrage rendu</th><td>L’opération est approuvée sans partenaire minoritaire : le fondateur veut garder les mains libres. Le risque d’un départ précoce du dirigeant de la société acquise est accepté ; sa probabilité et ses conséquences sont jugées acceptables.</td></tr>
+<tr><th scope="row">Renoncements</th><td>Le directeur des opérations, qui conduit le redressement d’une filiale importante, est aussi le mieux placé pour mener l’intégration : la fiche dit qui reprend ses responsabilités, ce qui est différé et ce que cette réorganisation coûte.</td></tr>
+<tr><th scope="row">Hypothèses déterminantes</th><td>Le dirigeant de la société acquise reste dix-huit mois. La liberté conservée permet les choix qui motivaient le refus du partenaire.</td></tr>
+<tr><th scope="row">Faits à surveiller</th><td>Un départ du dirigeant de la société acquise ; une exposition qui sortirait de la limite acceptée par les actionnaires.</td></tr>
+<tr><th scope="row">Mise en œuvre</th><td>Un responsable est désigné pour suivre la dépendance au dirigeant de la société acquise ; une partie du prix est liée à son maintien.</td></tr>
+<tr><th scope="row">Revue</th><td>Un an après la décision, et sans attendre si le dirigeant de la société acquise part. Le responsable du suivi présente les faits ; celui qui avait formulé l’objection en discute l’interprétation.</td></tr>
+</tbody></table></figure>
+<p class="figure-source">Note : cas fictif. Au quatrième mois, le dirigeant de la société acquise part : la partie du prix liée à son maintien n’est pas versée, et le conseil revoit les moyens, le calendrier et les résultats attendus.</p>
+</figure>
 </section>
 <section class="fiche" id="instrument-2" aria-labelledby="instrument-2-h">
 <header class="fiche-tete"><h3 id="instrument-2-h"><span class="fiche-num">2<span class="sr-only">.</span></span> <span class="fiche-titre">Les rôles et les décisions réellement remontées</span></h3><p class="provenance">Adaptation de RAPID®, outil de Bain &amp; Company présenté par Paul Rogers et Marcia Blenko<a class="ref" href="#source-10"><span class="sr-only">Source </span>10</a> ; le portage des lectures et l’inventaire des remontées sont des ajouts d’Alides.</p></header>
