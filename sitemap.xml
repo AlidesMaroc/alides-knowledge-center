@@ -2,7 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://revue.alides.org/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
   <url><loc>https://revue.alides.org/a-quel-titre-decidez-vous.html</loc><priority>0.9</priority></url>
+  <url><loc>https://revue.alides.org/a-quel-titre-decidez-vous-article-1.html</loc><priority>0.8</priority></url>
+  <url><loc>https://revue.alides.org/a-quel-titre-decidez-vous-article-2.html</loc><priority>0.8</priority></url>
+  <url><loc>https://revue.alides.org/a-quel-titre-decidez-vous-article-3.html</loc><priority>0.8</priority></url>
+  <url><loc>https://revue.alides.org/a-quel-titre-decidez-vous-article-4.html</loc><priority>0.8</priority></url>
+  <url><loc>https://revue.alides.org/a-quel-titre-decidez-vous-article-5.html</loc><priority>0.8</priority></url>
+  <url><loc>https://revue.alides.org/a-quel-titre-decidez-vous-conclusion.html</loc><priority>0.7</priority></url>
   <url><loc>https://revue.alides.org/a-quel-titre-decidez-vous-instruments.html</loc><priority>0.7</priority></url>
+  <url><loc>https://revue.alides.org/a-quel-titre-decidez-vous-instrument-1.html</loc><priority>0.6</priority></url>
+  <url><loc>https://revue.alides.org/a-quel-titre-decidez-vous-instrument-2.html</loc><priority>0.6</priority></url>
+  <url><loc>https://revue.alides.org/a-quel-titre-decidez-vous-instrument-3.html</loc><priority>0.6</priority></url>
+  <url><loc>https://revue.alides.org/a-quel-titre-decidez-vous-instrument-4.html</loc><priority>0.6</priority></url>
+  <url><loc>https://revue.alides.org/a-quel-titre-decidez-vous-instrument-5.html</loc><priority>0.6</priority></url>
+  <url><loc>https://revue.alides.org/a-quel-titre-decidez-vous-sources.html</loc><priority>0.5</priority></url>
   <url><loc>https://revue.alides.org/dossier-ete-2026-complet.html</loc><priority>0.9</priority></url>
   <url><loc>https://revue.alides.org/dossier-q2-2026-complet.html</loc><priority>0.8</priority></url>
   <url><loc>https://revue.alides.org/dossier-q1-2026-complet.html</loc><priority>0.8</priority></url>
