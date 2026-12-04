@@ -121,6 +121,12 @@ h3 .badge{vertical-align:.25em;margin-left:.5rem}
 .btn-primary:hover{background:var(--gold-soft);color:var(--navy)}
 .btn-secondary{background:transparent;color:var(--white);border-color:rgba(255,255,255,.55)}
 .btn-secondary:hover{border-color:var(--gold);color:var(--white)}
+/* Édition PDF du dossier : lien de texte sous les deux boutons de la couverture */
+.actions .pdf{flex-basis:100%;margin:-.25rem 0 0;max-width:none}
+.actions .pdf a{display:inline-flex;flex-wrap:wrap;align-items:center;gap:0 .625rem;min-height:44px;font-family:var(--sans);font-size:.9rem;font-weight:500;line-height:1.4;color:var(--white);text-decoration:none}
+.actions .pdf .lib{text-decoration:underline;text-decoration-color:rgba(255,255,255,.45);text-decoration-thickness:1px;text-underline-offset:.3em}
+.actions .pdf a:hover .lib{text-decoration-color:currentColor}
+.actions .pdf .poids{font-size:.8125rem;font-weight:400;font-variant-numeric:lining-nums;color:rgba(255,255,255,.72)}
 
 /* Parcours de lecture */
 .paths{max-width:var(--container);margin:0 auto;padding:var(--s4) var(--gutter) 0}
@@ -472,6 +478,7 @@ article.chapter > p:not([class]){text-align:justify;text-wrap:wrap;-webkit-hyphe
 <div class="actions">
 <a class="btn btn-primary" href="#synthese">Lire la synthèse</a>
 <a class="btn btn-secondary" href="#article-1">Explorer les cinq articles</a>
+<p class="pdf"><a href="le-vrai-prix-dune-nomination.pdf" target="_top"><span class="lib">Télécharger le PDF</span><span class="poids">49 pages, 775 Ko</span></a></p>
 </div>
 </div></section>
 <nav class="print-toc" aria-label="Sommaire (impression)"><h2>Sommaire</h2><ol><li><span class="n">Éditorial</span>Recruter n’est pas acheter</li><li><span class="n">Ouverture</span>Synthèse exécutive</li><li><span class="n">Article 01</span>L’économie complète d’une nomination</li><li><span class="n">Article 02</span>La performance ne voyage jamais seule</li><li><span class="n">Article 03</span>Promotion interne, recrutement externe ou architecture hybride</li><li><span class="n">Article 04</span>Toute nomination sélectionne aussi ceux qui restent</li><li><span class="n">Article 05</span>La nomination ne s’achève pas à la signature</li><li><span class="n">Perspective</span>Les organisations à pouvoir concentré</li><li><span class="n">Méthodologie</span>Modèle économique et méthodologie</li><li><span class="n">Outil de décision</span>Cadre Alides de la valeur d’une nomination</li><li><span class="n">Outil de décision</span>Dix questions avant toute nomination</li><li><span class="n">En clôture</span>Conclusion</li><li><span class="n">Annexes</span>Méthodologie, limites et bibliographie commentée</li></ol></nav>
@@ -506,7 +513,7 @@ article.chapter > p:not([class]){text-align:justify;text-wrap:wrap;-webkit-hyphe
 <li><a href="#conclusion"><span class="n">En clôture</span>Conclusion</a></li>
 <li><a href="#bibliographie"><span class="n">Annexes</span>Méthodologie, limites et bibliographie commentée</a></li>
 </ol>
-<div class="toc-tools"><p class="toc-group" style="margin-top:0;padding:0 0 .4rem;border:0">Outils</p><a href="cadre-alides-valeur-nomination-embed.html">Cadre Alides — page autonome</a><br><a href="#article-5-protocole-de-suivi-la-revue-alides-de-nomination">Revue Alides de nomination</a></div>
+<div class="toc-tools"><p class="toc-group" style="margin-top:0;padding:0 0 .4rem;border:0">Outils</p><a href="cadre-alides-valeur-nomination-embed.html">Cadre Alides — page autonome</a><br><a href="#article-5-protocole-de-suivi-la-revue-alides-de-nomination">Revue Alides de nomination</a><br><a href="le-vrai-prix-dune-nomination.pdf" target="_top">Télécharger le PDF</a></div>
 </nav></details>
 <main id="contenu">
 <article class="chapter" id="editorial" aria-labelledby="editorial-h"><header class="chapter-head"><p class="kicker">Éditorial</p><h2 id="editorial-h">Recruter n’est pas acheter</h2></header><p>Les conseils connaissent bien le coût visible d’une recherche : des hono­raires, une rému­né­ra­tion, par­fois une prime d’arri­vée. Ils suivent beau­coup moins ce qu’une nomi­na­tion a pro­duit ou détruit dans les années qui suivent. Le pre­mier chiffre figure dans un contrat. Le second n’appa­raît que rare­ment dans les dos­siers soumis à un conseil d’admi­nis­tra­tion, alors qu’il est celui qui engage l’organisation.</p>
