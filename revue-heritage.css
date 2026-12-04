@@ -31,8 +31,8 @@
   --rv-rule:#DAD3C6;
   --rv-serif:"EB Garamond",Garamond,"Times New Roman",Georgia,serif;
   --rv-sans:"Inter","Helvetica Neue",Arial,sans-serif;
-  --rv-fs:20px;
-  --rv-lh:1.65;
+  --rv-fs:22px;
+  --rv-lh:1.6;
   --rv-container:1200px;
   --rv-gutter:clamp(16px,4vw,40px);
 
@@ -55,8 +55,7 @@
   --alides-text-light:#5B6274;
   --alides-gold-dark:#806327;
 }
-@media (max-width:1023px){:root{--rv-fs:19px}}
-@media (max-width:480px){:root{--rv-fs:18px;--rv-lh:1.6}}
+@media (max-width:47.99em){:root{--rv-fs:19px;--rv-lh:1.58}}
 
 /* ================================================================
    2. CORPS DE LECTURE
@@ -68,6 +67,15 @@
 .article-full-body p,.article-full-body li,
 .content-body p,.content-body li,
 .prose p,.prose li{font-size:var(--rv-fs);line-height:var(--rv-lh);text-align:left;-webkit-hyphens:manual;hyphens:manual}
+
+/* ================================================================
+   2 bis. TEXTE COURANT (décembre 2026)
+   Même corps et même alignement que le dossier « À quel titre
+   décidez-vous ? » : texte justifié, coupes de mots préparées à la
+   fabrication (traits d'union conditionnels), jamais laissées au navigateur.
+   ================================================================ */
+.article-content > p:not([class]),.article-conclusion > p:not([class]),.intro-text > p:not([class]),
+.article-full-body > p:not([class]),.content-body > p:not([class]),.prose > p:not([class]){text-align:justify;text-wrap:wrap;-webkit-hyphens:manual;hyphens:manual}
 
 /* ================================================================
    3. EN-TÊTE COMMUN
