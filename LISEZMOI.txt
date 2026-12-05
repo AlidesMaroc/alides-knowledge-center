@@ -5,6 +5,8 @@ Fichiers à déposer à la racine du dépôt de revue.alides.org (même niveau q
   fonts/                                 7 fichiers WOFF2 + licences (chemin relatif "fonts/" : garder le dossier à côté des pages)
   og-le-vrai-prix-dune-nomination.png    image de partage (chemin déclaré dans <head> : https://revue.alides.org/og-le-vrai-prix-dune-nomination.png)
   le-vrai-prix-dune-nomination.pdf       édition PDF du 4 décembre 2026 (49 pages) ; liée depuis la couverture et le bloc « Outils » de la page
+  l-actionnaire-n-est-pas-une-personne.pdf  édition PDF de « L’actionnaire n’est pas une personne » (Q2 2026), 5 décembre 2026, 43 pages ;
+                                         liée depuis la couverture et le sommaire de dossier-q2-2026-complet.html
   family-offices-marocains.pdf           édition PDF de « Family Offices marocains » (été 2026), 5 décembre 2026, 31 pages, fiche de travail remplissable ;
                                          liée depuis la couverture et le sommaire de dossier-ete-2026-complet.html
   index.html                             page d'accueil mise à jour (nouveau « Dernier dossier », Family Offices passé en archives 2026, image de partage)

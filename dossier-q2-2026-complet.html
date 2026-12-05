@@ -324,6 +324,12 @@
         footer .footer-links a:hover { color: var(--alides-white); }
         footer .footer-copy { font-family: var(--font-ui); font-size: 0.7rem; color: rgba(247, 245, 242, 0.4); }
 
+        /* Édition PDF du dossier */
+        .dossier-pdf { margin-top: 1.6rem; font-family: var(--font-ui); font-size: 0.9rem; }
+        .dossier-pdf a { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 .625rem; min-height: 44px; color: var(--alides-midnight); text-decoration: none; }
+        .dossier-pdf .lib { font-weight: 500; text-decoration: underline; text-decoration-color: var(--alides-gold); text-decoration-thickness: 1px; text-underline-offset: .3em; }
+        .dossier-pdf a:hover .lib { text-decoration-color: currentColor; }
+        .dossier-pdf .poids { font-size: 0.8rem; color: var(--alides-text-light); font-variant-numeric: lining-nums; }
         /* MOBILE */
         @media (max-width: 768px) {
             footer .inner { flex-direction: column; gap: 1.5rem; text-align: center; }
@@ -387,6 +393,7 @@
             <span class="sep">·</span>
             <span>Family Offices</span>
         </div>
+        <p class="dossier-pdf"><a href="l-actionnaire-n-est-pas-une-personne.pdf"><span class="lib">Télécharger le PDF</span><span class="poids">43 pages, 1,1 Mo</span></a></p>
     </div>
 </section>
 
@@ -423,6 +430,12 @@
                 <a href="#article-4">
                     <span class="sommaire-num">Article 04</span>
                     <span class="sommaire-text">Constituer la fonction avant de chercher son titulaire</span>
+                </a>
+            </li>
+            <li class="sommaire-item">
+                <a href="l-actionnaire-n-est-pas-une-personne.pdf">
+                    <span class="sommaire-num">Édition PDF</span>
+                    <span class="sommaire-text">Le dossier complet, 43 pages, avec ses figures et ses instruments</span>
                 </a>
             </li>
         </ul>
