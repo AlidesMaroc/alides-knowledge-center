@@ -19,3 +19,10 @@
 .rv-nav a.kc-cta,.site-nav a.kc-cta,.site ul a.kc-cta{padding:.42em .9em;border-bottom-width:1px}
 .rv-nav a.kc-cta,.site-nav a.kc-cta{background-size:0 0}
 .site ul a.kc-cta{margin:0;padding:.35em .8em}.site ul li:has(.kc-cta){display:flex;align-items:center}
+/* Renvois dans le texte : un passage de dossier relié à une page d'alides.org (fiche, mandat réalisé, page Familles) */
+p.kc-renvoi{margin:1.75rem 0;padding:.2rem 0 .2rem 1rem;border-left:2px solid #B49B6E;text-align:left;text-indent:0;hyphens:manual;-webkit-hyphens:manual;font-family:"EB Garamond","Repli Garamond",Garamond,Georgia,serif;font-size:1.1rem;line-height:1.4;font-style:normal;color:#142036;max-width:44rem}
+p.kc-renvoi::first-letter{all:unset}
+p.kc-renvoi .kc-renvoi-type{display:block;margin:0 0 .15rem;font-size:.95rem;font-variant-caps:all-small-caps;letter-spacing:.05em;color:#745922}
+p.kc-renvoi a{color:#142036!important;text-decoration:underline;text-decoration-color:#B49B6E;text-decoration-thickness:1px;text-underline-offset:.2em;background:none;border:0;font-weight:500;overflow-wrap:anywhere}
+p.kc-renvoi a:hover,p.kc-renvoi a:focus-visible{text-decoration-thickness:2px;outline-offset:3px}
+@media print{p.kc-renvoi{display:none!important}}
